@@ -59,6 +59,17 @@ const ExperienciaDetallePage = () => {
         <ArrowLeft className="h-4 w-4" /> Volver a experiencias
       </Link>
 
+      {/* Hero image */}
+      {experiencia.imagen && (
+        <div className="mb-8 overflow-hidden rounded-xl">
+          <img
+            src={experiencia.imagen}
+            alt={experiencia.titulo}
+            className="w-full h-64 sm:h-80 object-cover"
+          />
+        </div>
+      )}
+
       {/* Encabezado */}
       <div className="mb-8">
         <div className="mb-3 flex flex-wrap items-center gap-2">

@@ -8,7 +8,7 @@ export interface Evidencia {
   tipo: TipoEvidencia;
   archivoUrl: string;
   descripcion: string;
-  experienciasRelacionadas: string[]; // IDs de experiencias
+  experienciasRelacionadas: string[];
 }
 
 export interface Experiencia {
@@ -18,12 +18,13 @@ export interface Experiencia {
   tipo: TipoExperiencia;
   descripcion: string;
   proposito: string;
-  evidencias: string[]; // URLs o nombres de archivo, max 5
+  evidencias: string[];
   desafiosHabilidades: string;
   reflexion: string;
   loNumero: LONumero;
   loDemostracion: string;
   tags?: string[];
+  imagen?: string;
 }
 
 export interface Perfil {
@@ -48,7 +49,6 @@ export const LO_DESCRIPCIONES: Record<LONumero, string> = {
   LO7: "Reconocer y considerar las cuestiones de ética en las acciones.",
 };
 
-// Datos de ejemplo mínimos (marcados como EJEMPLO)
 export const perfilInicial: Perfil = {
   nombre: "Nombre del Estudiante",
   grado: "11° / 12°",
@@ -69,25 +69,133 @@ export const perfilInicial: Perfil = {
   ],
 };
 
+import imgRepresentante from "@/assets/experiencias/representante-curso.jpeg";
+import imgPresidente from "@/assets/experiencias/presidente-comite.jpeg";
+import imgGimnasio from "@/assets/experiencias/entrenamiento-gimnasio.jpeg";
+import imgPodcast from "@/assets/experiencias/podcast-dayana.jpeg";
+import imgMacroproyecto from "@/assets/experiencias/macroproyecto-colombia.png";
+import imgFundamental from "@/assets/experiencias/prelanzamiento-fundamental.jpeg";
+
 export const experienciasIniciales: Experiencia[] = [
   {
-    id: "ejemplo-1",
-    fechaPeriodo: "Enero – Marzo 2025",
-    titulo: "[EJEMPLO] Taller de pintura comunitaria",
-    tipo: "Creatividad",
+    id: "representante-curso",
+    fechaPeriodo: "23 de octubre de 2025 (año escolar 2025–2026)",
+    titulo: "Representante del curso (Décimo B)",
+    tipo: "Servicio",
     descripcion:
-      "Participé en un taller de pintura mural en el centro comunitario del barrio. Trabajé con un grupo de 8 personas y mi rol fue diseñar el boceto principal.",
+      "Actué como enlace entre estudiantes y docentes; comuniqué información, coordiné actividades y apoyé la convivencia del grupo.",
     proposito:
-      "Quería explorar mi creatividad fuera del contexto académico y contribuir visualmente a mi comunidad.",
+      "Pendiente por completar — describe tu motivación personal para asumir este rol.",
     evidencias: [],
     desafiosHabilidades:
-      "El mayor reto fue coordinar las ideas del grupo. Desarrollé habilidades de comunicación y trabajo en equipo.",
+      "Pendiente por completar — describe los desafíos que enfrentaste y las habilidades que desarrollaste.",
     reflexion:
-      "Aprendí que el arte puede ser una herramienta de conexión. Crecí en mi capacidad de escuchar ideas diferentes. La próxima vez dedicaría más tiempo a la planificación.",
+      "Pendiente por completar — reflexiona sobre lo que aprendiste y cómo creciste.",
+    loNumero: "LO1",
+    loDemostracion:
+      "Pendiente por completar — explica cómo identificaste tus fortalezas y áreas de crecimiento en esta experiencia.",
+    tags: ["liderazgo", "servicio", "comunicación"],
+    imagen: imgRepresentante,
+  },
+  {
+    id: "presidente-comite",
+    fechaPeriodo: "23 de octubre de 2025",
+    titulo: "Presidente del Comité Escolar de Convivencia",
+    tipo: "Actividad",
+    descripcion:
+      "Lideré reuniones, apoyé mediación de conflictos y colaboré con convivencia/coordinación para mejorar el ambiente escolar.",
+    proposito:
+      "Pendiente por completar — describe tu motivación personal para liderar este comité.",
+    evidencias: [],
+    desafiosHabilidades:
+      "Pendiente por completar — describe los desafíos que enfrentaste y las habilidades que desarrollaste.",
+    reflexion:
+      "Pendiente por completar — reflexiona sobre lo que aprendiste y cómo creciste.",
+    loNumero: "LO7",
+    loDemostracion:
+      "Pendiente por completar — explica cómo reconociste y consideraste las cuestiones éticas en tus acciones.",
+    tags: ["liderazgo", "ética", "convivencia"],
+    imagen: imgPresidente,
+  },
+  {
+    id: "entrenamiento-gimnasio",
+    fechaPeriodo: "3 de junio de 2023 – 4 de diciembre de 2025 (continúa)",
+    titulo: "Entrenamiento constante en el gimnasio",
+    tipo: "Actividad",
+    descripcion:
+      "Asistencia regular al gimnasio con rutina estructurada para mejorar fuerza, técnica y condición física, con disciplina y seguimiento.",
+    proposito:
+      "Pendiente por completar — describe tu motivación personal para mantener esta rutina.",
+    evidencias: [],
+    desafiosHabilidades:
+      "Pendiente por completar — describe los desafíos que enfrentaste y las habilidades que desarrollaste.",
+    reflexion:
+      "Pendiente por completar — reflexiona sobre lo que aprendiste y cómo creciste.",
+    loNumero: "LO4",
+    loDemostracion:
+      "Pendiente por completar — explica cómo demostraste perseverancia y compromiso en esta experiencia.",
+    tags: ["disciplina", "salud", "perseverancia"],
+    imagen: imgGimnasio,
+  },
+  {
+    id: "podcast-dayana",
+    fechaPeriodo: "8 de noviembre de 2025",
+    titulo: "Podcast con la Dra. Dayana (Yogui) Herrera",
+    tipo: "Creatividad",
+    descripcion:
+      "Fui host/entrevistador; grabación en la terraza de la casa de Juan José; equipo apoyó grabación y Nicolás editó; guié la conversación y estructuré preguntas sobre entrenamiento, nutrición y estilo de vida.",
+    proposito:
+      "Pendiente por completar — describe tu motivación personal para crear este podcast.",
+    evidencias: [],
+    desafiosHabilidades:
+      "Pendiente por completar — describe los desafíos que enfrentaste y las habilidades que desarrollaste.",
+    reflexion:
+      "Pendiente por completar — reflexiona sobre lo que aprendiste y cómo creciste.",
+    loNumero: "LO3",
+    loDemostracion:
+      "Pendiente por completar — explica cómo iniciaste y planificaste esta actividad.",
+    tags: ["creatividad", "podcast", "planificación"],
+    imagen: imgPodcast,
+  },
+  {
+    id: "macroproyecto-colombia",
+    fechaPeriodo: "22 de noviembre de 2025",
+    titulo: "Macroproyecto: Made in Colombia",
+    tipo: "Creatividad",
+    descripcion:
+      "Participé en la preparación del macroproyecto con enfoque en economía colombiana; realizamos una coreografía/presentación grupal y coordinamos vestuario y ensayos. Tema general: \"Colombia, tierra querida\".",
+    proposito:
+      "Pendiente por completar — describe tu motivación personal para participar en este proyecto.",
+    evidencias: [],
+    desafiosHabilidades:
+      "Pendiente por completar — describe los desafíos que enfrentaste y las habilidades que desarrollaste.",
+    reflexion:
+      "Pendiente por completar — reflexiona sobre lo que aprendiste y cómo creciste.",
     loNumero: "LO5",
     loDemostracion:
-      "Trabajé de forma colaborativa con personas de diferentes edades y reconocí el valor de integrar distintas perspectivas.",
-    tags: ["comunidad", "arte"],
+      "Pendiente por completar — explica cómo demostraste habilidades de trabajo colaborativo.",
+    tags: ["creatividad", "Colombia", "trabajo en equipo"],
+    imagen: imgMacroproyecto,
+  },
+  {
+    id: "prelanzamiento-fundamental",
+    fechaPeriodo: "25 de noviembre de 2025 (6:00–7:00 p. m.)",
+    titulo: "Pre-lanzamiento de Fundamental Academy",
+    tipo: "Creatividad",
+    descripcion:
+      "Presentación en vivo de ~1 hora por YouTube; estructuré el contenido y dirigí la transmisión para comunicar la propuesta de la comunidad privada e interactuar con la audiencia.",
+    proposito:
+      "Pendiente por completar — describe tu motivación personal para crear esta comunidad.",
+    evidencias: [],
+    desafiosHabilidades:
+      "Pendiente por completar — describe los desafíos que enfrentaste y las habilidades que desarrollaste.",
+    reflexion:
+      "Pendiente por completar — reflexiona sobre lo que aprendiste y cómo creciste.",
+    loNumero: "LO3",
+    loDemostracion:
+      "Pendiente por completar — explica cómo iniciaste y planificaste esta actividad.",
+    tags: ["creatividad", "emprendimiento", "YouTube"],
+    imagen: imgFundamental,
   },
 ];
 
