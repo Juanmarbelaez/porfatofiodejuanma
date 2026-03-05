@@ -65,7 +65,7 @@ const ExperienciaDetallePage = () => {
           <img
             src={experiencia.imagen}
             alt={experiencia.titulo}
-            className="w-full h-64 sm:h-80 object-cover"
+            className="w-full h-64 sm:h-80 object-cover object-top"
           />
         </div>
       )}
