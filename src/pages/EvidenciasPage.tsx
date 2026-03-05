@@ -13,20 +13,19 @@ const EvidenciasPage = () => {
   const evidencias = evidenciasIniciales;
 
   return (
-    <div className="mx-auto max-w-5xl px-4 py-12">
-      <h1 className="mb-2 font-serif text-4xl">Evidencias</h1>
-      <p className="mb-8 text-muted-foreground">
-        Biblioteca central de documentos, fotos, videos, certificados y enlaces.
-      </p>
+    <div className="mx-auto max-w-4xl px-4 py-16">
+      <div className="mb-12 text-center">
+        <h1 className="mb-3 font-serif text-5xl">Evidencias</h1>
+        <p className="text-muted-foreground">
+          Documentos, fotografías, certificados y recursos de mis experiencias CAS.
+        </p>
+      </div>
 
       {evidencias.length === 0 ? (
-        <div className="rounded-lg border border-dashed bg-card p-16 text-center">
-          <Archive className="mx-auto mb-4 h-12 w-12 text-muted-foreground/40" />
-          <h2 className="mb-2 font-serif text-xl text-muted-foreground">
-            Sin evidencias aún
-          </h2>
-          <p className="text-sm text-muted-foreground">
-            Las evidencias aparecerán aquí conforme se agreguen a las experiencias.
+        <div className="flex flex-col items-center py-20">
+          <Archive className="mb-4 h-16 w-16 text-muted-foreground/20" />
+          <p className="text-muted-foreground">
+            Las evidencias aparecerán aquí conforme se documenten las experiencias.
           </p>
         </div>
       ) : (
@@ -34,17 +33,15 @@ const EvidenciasPage = () => {
           {evidencias.map((ev) => {
             const Icon = tipoIconos[ev.tipo] || FileText;
             return (
-              <div key={ev.id} className="rounded-lg border bg-card p-5">
+              <div key={ev.id} className="rounded-xl border border-border/50 bg-card p-5">
                 <div className="mb-3 flex items-center gap-2">
                   <Icon className="h-5 w-5 text-primary" />
                   <span className="rounded-full bg-secondary px-2.5 py-0.5 text-xs capitalize text-muted-foreground">
                     {ev.tipo}
                   </span>
                 </div>
-                <h3 className="mb-1 font-medium">{ev.nombre}</h3>
-                <p className="mb-3 text-sm text-muted-foreground">
-                  {ev.descripcion}
-                </p>
+                <h3 className="mb-1 font-medium text-foreground">{ev.nombre}</h3>
+                <p className="mb-3 text-sm text-muted-foreground">{ev.descripcion}</p>
                 {ev.archivoUrl && (
                   <a
                     href={ev.archivoUrl}
@@ -58,9 +55,7 @@ const EvidenciasPage = () => {
                 {ev.experienciasRelacionadas.length > 0 && (
                   <div className="mt-3 flex flex-wrap gap-1">
                     {ev.experienciasRelacionadas.map((expId) => {
-                      const exp = experienciasIniciales.find(
-                        (e) => e.id === expId
-                      );
+                      const exp = experienciasIniciales.find((e) => e.id === expId);
                       return exp ? (
                         <span
                           key={expId}
