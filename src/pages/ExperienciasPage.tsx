@@ -1,13 +1,12 @@
 import { useState, useMemo } from "react";
 import {
   experienciasIniciales,
-  PLANTILLA_EXPERIENCIA,
   TipoExperiencia,
   LONumero,
 } from "@/lib/cas-data";
 import ExperienceCard from "@/components/ExperienceCard";
 import { TypeBadge, LOBadge } from "@/components/CASBadges";
-import { Search, LayoutGrid, Table, Copy, Check, Calendar } from "lucide-react";
+import { Search, LayoutGrid, Table, Calendar } from "lucide-react";
 import { Link } from "react-router-dom";
 
 const tipos: TipoExperiencia[] = ["Creatividad", "Actividad", "Servicio"];
@@ -19,7 +18,7 @@ const ExperienciasPage = () => {
   const [filtroTipo, setFiltroTipo] = useState<TipoExperiencia | "">("");
   const [filtroLO, setFiltroLO] = useState<LONumero | "">("");
   const [vista, setVista] = useState<"cards" | "table">("cards");
-  const [copiado, setCopiado] = useState(false);
+
 
   const filtradas = useMemo(() => {
     return experiencias
@@ -37,11 +36,7 @@ const ExperienciasPage = () => {
       .sort((a, b) => a.fechaPeriodo.localeCompare(b.fechaPeriodo));
   }, [experiencias, filtroTipo, filtroLO, busqueda]);
 
-  const copiarPlantilla = () => {
-    navigator.clipboard.writeText(PLANTILLA_EXPERIENCIA);
-    setCopiado(true);
-    setTimeout(() => setCopiado(false), 2000);
-  };
+
 
   return (
     <div className="mx-auto max-w-5xl px-4 py-12">
@@ -140,26 +135,6 @@ const ExperienciasPage = () => {
         </div>
       )}
 
-      {/* Plantilla para agregar */}
-      <div className="mt-12 rounded-lg border border-dashed border-primary/30 bg-primary/5 p-6">
-        <h2 className="mb-2 font-serif text-xl">
-          Agregar nueva experiencia
-        </h2>
-        <p className="mb-4 text-sm text-muted-foreground">
-          Copia esta plantilla, llénala y pégala para agregar una nueva experiencia.
-        </p>
-        <div className="relative">
-          <pre className="overflow-x-auto rounded-md border bg-card p-4 text-xs leading-relaxed text-muted-foreground">
-            {PLANTILLA_EXPERIENCIA}
-          </pre>
-          <button
-            onClick={copiarPlantilla}
-            className="absolute right-3 top-3 rounded-md border bg-card p-1.5 text-muted-foreground transition-colors hover:text-foreground"
-          >
-            {copiado ? <Check className="h-4 w-4 text-primary" /> : <Copy className="h-4 w-4" />}
-          </button>
-        </div>
-      </div>
     </div>
   );
 };
