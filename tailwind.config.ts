@@ -13,6 +13,10 @@ export default {
       },
     },
     extend: {
+      fontFamily: {
+        sans: ['DM Sans', 'sans-serif'],
+        serif: ['DM Serif Display', 'serif'],
+      },
       colors: {
         border: "hsl(var(--border))",
         input: "hsl(var(--input))",
@@ -56,6 +60,14 @@ export default {
           "accent-foreground": "hsl(var(--sidebar-accent-foreground))",
           border: "hsl(var(--sidebar-border))",
           ring: "hsl(var(--sidebar-ring))",
+        },
+        cas: {
+          creativity: "hsl(var(--cas-creativity))",
+          "creativity-bg": "hsl(var(--cas-creativity-bg))",
+          activity: "hsl(var(--cas-activity))",
+          "activity-bg": "hsl(var(--cas-activity-bg))",
+          service: "hsl(var(--cas-service))",
+          "service-bg": "hsl(var(--cas-service-bg))",
         },
       },
       borderRadius: {
