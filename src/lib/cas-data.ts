@@ -141,7 +141,7 @@ export const experienciasIniciales: Experiencia[] = [
   },
   {
     id: "entrenamiento-gimnasio",
-    fechaPeriodo: "3 de junio de 2023 – 4 de diciembre de 2025 (continúa)",
+    fechaPeriodo: "3 de junio de 2023 – (continúa)",
     titulo: "Entrenamiento constante en el gimnasio",
     tipo: "Actividad",
     descripcion:
