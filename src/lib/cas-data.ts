@@ -298,7 +298,7 @@ export const experienciasIniciales: Experiencia[] = [
       "Quería involucrarme activamente en un proyecto del colegio que me permitiera trabajar con otros compañeros hacia un objetivo común. Me interesaba explorar la identidad colombiana desde un enfoque creativo y aprender a coordinar una presentación grupal.",
     evidencias: [imgMacroproyecto],
     desafiosHabilidades:
-      "Coordinar ensayos con un grupo grande fue complicado: no todos tenían la misma disponibilidad ni el mismo nivel de compromiso. Desarrollé habilidades de organización, negociación de tiempos y motivación de equipo. También aprendí a adaptarme cuando las cosas no salían como se habían planeado.",
+      "Coordinar ensayos con un grupo grande fue complicado: no todos tenían el mismo nivel de compromiso. Desarrollé habilidades de organización, negociación de tiempos y motivación de equipo. También aprendí a adaptarme cuando las cosas no salían como se habían planeado.",
     reflexion:
       "Esta experiencia me recordó que los mejores resultados se logran cuando cada persona aporta desde sus fortalezas. Aprendí a confiar en los demás y a soltar el control cuando era necesario. La presentación final fue el reflejo de un trabajo colectivo que requirió paciencia y comunicación constante.",
     loNumero: "LO5",
