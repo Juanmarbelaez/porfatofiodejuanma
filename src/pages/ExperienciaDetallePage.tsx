@@ -1,4 +1,5 @@
 import { useParams, Link } from "react-router-dom";
+import { motion } from "framer-motion";
 import { experienciasIniciales, LO_DESCRIPCIONES } from "@/lib/cas-data";
 import { TypeBadge, LOBadge } from "@/components/CASBadges";
 import {
@@ -9,7 +10,6 @@ import {
   Lightbulb,
   ShieldCheck,
   BookOpen,
-  Paperclip,
 } from "lucide-react";
 
 const ExperienciaDetallePage = () => {
@@ -28,26 +28,10 @@ const ExperienciaDetallePage = () => {
   }
 
   const sections = [
-    {
-      icon: FileText,
-      title: "Descripción de la actividad",
-      content: experiencia.descripcion,
-    },
-    {
-      icon: Target,
-      title: "Propósito personal",
-      content: experiencia.proposito,
-    },
-    {
-      icon: ShieldCheck,
-      title: "Desafíos y habilidades desarrolladas",
-      content: experiencia.desafiosHabilidades,
-    },
-    {
-      icon: Lightbulb,
-      title: "Reflexión personal",
-      content: experiencia.reflexion,
-    },
+    { icon: FileText, title: "Descripción de la actividad", content: experiencia.descripcion },
+    { icon: Target, title: "Propósito personal", content: experiencia.proposito },
+    { icon: ShieldCheck, title: "Desafíos y habilidades desarrolladas", content: experiencia.desafiosHabilidades },
+    { icon: Lightbulb, title: "Reflexión personal", content: experiencia.reflexion },
   ];
 
   return (
@@ -61,17 +45,27 @@ const ExperienciaDetallePage = () => {
 
       {/* Hero image */}
       {experiencia.imagen && (
-        <div className="mb-8 overflow-hidden rounded-xl">
+        <motion.div
+          initial={{ opacity: 0, scale: 0.97 }}
+          animate={{ opacity: 1, scale: 1 }}
+          transition={{ duration: 0.5 }}
+          className="mb-8 overflow-hidden rounded-xl"
+        >
           <img
             src={experiencia.imagen}
             alt={experiencia.titulo}
             className="w-full h-auto rounded-xl"
           />
-        </div>
+        </motion.div>
       )}
 
       {/* Encabezado */}
-      <div className="mb-8">
+      <motion.div
+        initial={{ opacity: 0, y: 16 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ duration: 0.5, delay: 0.1 }}
+        className="mb-8"
+      >
         <div className="mb-3 flex flex-wrap items-center gap-2">
           <TypeBadge tipo={experiencia.tipo} size="md" />
           <LOBadge lo={experiencia.loNumero} size="md" />
@@ -93,12 +87,18 @@ const ExperienciaDetallePage = () => {
             ))}
           </div>
         )}
-      </div>
+      </motion.div>
 
       {/* Secciones */}
       <div className="space-y-6">
-        {sections.map(({ icon: Icon, title, content }) => (
-          <div key={title} className="rounded-lg border bg-card p-5">
+        {sections.map(({ icon: Icon, title, content }, i) => (
+          <motion.div
+            key={title}
+            initial={{ opacity: 0, y: 16 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.4, delay: 0.2 + i * 0.08 }}
+            className="rounded-lg border bg-card p-5"
+          >
             <h2 className="mb-2 flex items-center gap-2 font-serif text-lg">
               <Icon className="h-4 w-4 text-primary" />
               {title}
@@ -106,12 +106,16 @@ const ExperienciaDetallePage = () => {
             <p className="text-sm leading-relaxed text-muted-foreground whitespace-pre-line">
               {content}
             </p>
-          </div>
+          </motion.div>
         ))}
 
-
         {/* LO */}
-        <div className="rounded-lg border border-primary/20 bg-primary/5 p-5">
+        <motion.div
+          initial={{ opacity: 0, y: 16 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.4, delay: 0.55 }}
+          className="rounded-lg border border-primary/20 bg-primary/5 p-5"
+        >
           <h2 className="mb-2 flex items-center gap-2 font-serif text-lg">
             <BookOpen className="h-4 w-4 text-primary" />
             Resultado de Aprendizaje — {experiencia.loNumero}
@@ -122,7 +126,7 @@ const ExperienciaDetallePage = () => {
           <p className="text-sm leading-relaxed text-muted-foreground">
             {experiencia.loDemostracion}
           </p>
-        </div>
+        </motion.div>
       </div>
     </div>
   );
