@@ -367,6 +367,26 @@ export const experienciasIniciales: Experiencia[] = [
     tags: ["servicio", "emprendimiento", "marketing", "comunidad"],
     imagen: imgSegundoLanzamiento,
   },
+  {
+    id: "llamadas-preguntas-respuestas",
+    fechaPeriodo: "Sábados desde noviembre de 2025 – (continúa)",
+    titulo: "Llamadas de Preguntas y Respuestas en Fundamental Academy",
+    tipo: "Servicio",
+    descripcion:
+      "Conduzco llamadas exclusivas de preguntas y respuestas todos los sábados para los miembros de Fundamental Academy. En estas sesiones, los miembros traen sus dudas específicas sobre hábitos, alimentación, sueño y ejercicio, y yo les respondo en directo con ejemplos prácticos, claridad y estrategias aplicables para que avancen con confianza.",
+    proposito:
+      "Quería crear un espacio de valor real donde pudiera ayudar a las personas de forma personalizada. No me gusta dar consejos genéricos; prefiero entender el caso específico de cada persona y darle una solución que pueda aplicar inmediatamente. Las llamadas me permiten conectar directamente con quienes confían en mi asesoramiento.",
+    evidencias: [imgLlamadasPreguntas],
+    desafiosHabilidades:
+      "El mayor desafío fue aprender a responder en tiempo real sin preparación previa, manteniendo la claridad y la estructura. Tuve que desarrollar capacidad de escucha activa para entender el problema real que hay detrás de cada pregunta, y habilidad de síntesis para dar respuestas concretas en poco tiempo. También aprendí a manejar diferentes tipos de personalidades en un mismo espacio virtual.",
+    reflexion:
+      "Estas llamadas me han enseñado que el conocimiento solo tiene valor cuando se aplica al contexto de cada persona. No se trata de dar la información más completa, sino la más útil para ese momento específico. Me siento gratificado al ver cómo la comunidad avanza gracias a la claridad que les aporto, y eso me motiva a seguir mejorando mi capacidad de enseñar y comunicar.",
+    loNumero: "LO5",
+    loDemostracion:
+      "Demostré habilidades de trabajo colaborativo al crear y mantener un espacio donde la comunidad aprende mutuamente. Reconocí los beneficios de trabajar con otros: las preguntas de un miembro enriquecen a todos los presentes, y la interacción grupal genera un ambiente de apoyo que no podría lograr en formato individual.",
+    tags: ["servicio", "comunidad", "asesoría", "liderazgo"],
+    imagen: imgLlamadasPreguntas,
+  },
 ];
 
 export const evidenciasIniciales: Evidencia[] = [];
