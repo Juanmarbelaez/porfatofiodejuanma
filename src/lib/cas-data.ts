@@ -245,6 +245,106 @@ export const experienciasIniciales: Experiencia[] = [
     tags: ["creatividad", "emprendimiento", "YouTube"],
     imagen: imgFundamental,
   },
+  {
+    id: "caminatas-domingos",
+    fechaPeriodo: "Diciembre de 2023 – (continúa)",
+    titulo: "Caminatas dominicales con mi padre",
+    tipo: "Actividad",
+    descripcion:
+      "Todos los domingos salgo a caminar con mi padre como un hábito que mantenemos desde diciembre de 2023. Recorremos senderos y zonas verdes cercanas, combinando ejercicio con tiempo de calidad familiar y contacto con la naturaleza.",
+    proposito:
+      "Quería crear un espacio semanal para despejar mi mente, mantenerme activo y fortalecer la relación con mi padre. Caminar en la naturaleza me ayuda a desconectarme de las pantallas y a reflexionar sobre mi semana.",
+    evidencias: [imgCaminatas],
+    desafiosHabilidades:
+      "El principal desafío ha sido mantener la constancia durante más de dos años, incluso en semanas lluviosas o de mucha carga académica. Desarrollé disciplina para respetar este hábito y aprendí que la consistencia en las pequeñas acciones genera grandes resultados a largo plazo.",
+    reflexion:
+      "Estas caminatas me han enseñado que el bienestar no solo se construye en el gimnasio. Estar en la naturaleza con mi padre me da perspectiva, me calma y me recuerda la importancia de los vínculos familiares. Es uno de los hábitos que más valoro y que planeo mantener toda mi vida.",
+    loNumero: "LO4",
+    loDemostracion:
+      "Demostré perseverancia al sostener este hábito de forma ininterrumpida durante más de dos años, adaptándome a diferentes condiciones climáticas y de agenda sin abandonar el compromiso semanal.",
+    tags: ["naturaleza", "familia", "hábito", "bienestar"],
+    imagen: imgCaminatas,
+  },
+  {
+    id: "walkingpad",
+    fechaPeriodo: "2025 – (continúa)",
+    titulo: "WalkingPad: caminar mientras trabajo",
+    tipo: "Actividad",
+    descripcion:
+      "Compré una caminadora compacta (WalkingPad) para poder caminar mientras trabajo en mi contenido, mi negocio o mis estudios. Mi objetivo diario es alcanzar entre 10.000 y 12.000 pasos, manteniéndome activo incluso durante jornadas de trabajo sedentario.",
+    proposito:
+      "Quería encontrar una forma de mantenerme activo durante las horas que paso frente al computador. Sabía que el sedentarismo afecta la salud y la concentración, así que busqué una solución que me permitiera moverme sin sacrificar productividad.",
+    evidencias: [imgWalkingpad],
+    desafiosHabilidades:
+      "Al principio fue difícil concentrarme en tareas complejas mientras caminaba. Tuve que adaptar mi velocidad y aprender a gestionar mi atención en movimiento. Desarrollé mejor capacidad de multitarea y optimicé mis rutinas diarias para incluir más movimiento.",
+    reflexion:
+      "El WalkingPad me demostró que la salud y la productividad no son opuestas. Caminar mientras trabajo me mantiene más enfocado, con más energía y menos estrés. Es un cambio pequeño en mi entorno que tuvo un impacto grande en mi día a día.",
+    loNumero: "LO2",
+    loDemostracion:
+      "Emprendí el desafío de integrar movimiento constante en mi rutina de trabajo, desarrollando nuevas habilidades de concentración en movimiento y gestión de tiempo para cumplir mi meta diaria de pasos sin reducir mi productividad.",
+    tags: ["salud", "productividad", "hábito", "innovación"],
+    imagen: imgWalkingpad,
+  },
+  {
+    id: "kickboxing",
+    fechaPeriodo: "Junio de 2024 – (vacaciones escolares)",
+    titulo: "Kickboxing en vacaciones",
+    tipo: "Actividad",
+    descripcion:
+      "Practico kickboxing durante los periodos vacacionales (junio–agosto y diciembre–enero), aprovechando que tengo más tiempo para entrenar dos veces al día. Lo he hecho en cuatro periodos vacacionales consecutivos desde junio de 2024.",
+    proposito:
+      "Quería complementar mi entrenamiento de fuerza con un deporte de combate que me retara mental y físicamente. Las vacaciones me dan el tiempo necesario para dedicarme a esta disciplina con intensidad, y me permite explorar un tipo de entrenamiento completamente diferente al gimnasio.",
+    evidencias: [imgKickboxing],
+    desafiosHabilidades:
+      "Aprender técnicas de golpeo y defensa desde cero fue un reto grande. Tuve que desarrollar coordinación, reflejos y resistencia cardiovascular a un nivel que el gimnasio solo no me daba. También aprendí a manejar la incomodidad física y mental de un entrenamiento de contacto.",
+    reflexion:
+      "El kickboxing me sacó de mi zona de confort. Enfrentar un saco de boxeo o un compañero de sparring requiere una mentalidad diferente: control, respeto y valentía. Me enseñó que la fuerza física sin control mental no sirve de nada, y que la disciplina se demuestra en todos los contextos.",
+    loNumero: "LO2",
+    loDemostracion:
+      "Emprendí el desafío de aprender una disciplina deportiva completamente nueva, desarrollando habilidades de combate, coordinación y resistencia que no tenía antes, y mantuve la práctica de forma consistente en cada periodo vacacional.",
+    tags: ["deporte", "disciplina", "combate", "vacaciones"],
+    imagen: imgKickboxing,
+  },
+  {
+    id: "saltar-lazo",
+    fechaPeriodo: "Enero de 2025 – (continúa)",
+    titulo: "Saltar lazo como cardio post-gimnasio",
+    tipo: "Actividad",
+    descripcion:
+      "Incorporé el salto de lazo como uno de mis ejercicios cardiovasculares al final de mis rutinas de gimnasio. Lo intercalo con el assault bike y la caminata inclinada dependiendo del día, como parte de mi estrategia para mantener un buen nivel de condición cardiovascular.",
+    proposito:
+      "Necesitaba variar mis opciones de cardio para no caer en la monotonía y trabajar diferentes capacidades físicas. El lazo mejora la coordinación, la agilidad y la resistencia de una forma que otros cardios no ofrecen.",
+    evidencias: [imgLazo],
+    desafiosHabilidades:
+      "Al principio no podía mantener un ritmo constante sin tropezarme. Tuve que practicar la coordinación entre manos y pies hasta lograr series largas sin interrupciones. Desarrollé mejor agilidad, timing y resistencia cardiovascular.",
+    reflexion:
+      "Saltar lazo me enseñó que las habilidades más simples en apariencia requieren práctica y paciencia. Ver mi progreso de no poder hacer 20 saltos seguidos a mantener series de varios minutos me recuerda que todo mejora con constancia y humildad.",
+    loNumero: "LO1",
+    loDemostracion:
+      "Identifiqué que mi coordinación y agilidad eran áreas de crecimiento en comparación con mi fuerza. Al incorporar el lazo, trabajé específicamente en esas debilidades y las convertí en capacidades más desarrolladas.",
+    tags: ["cardio", "coordinación", "gimnasio", "constancia"],
+    imagen: imgLazo,
+  },
+  {
+    id: "assault-bike",
+    fechaPeriodo: "Enero de 2025 – (continúa)",
+    titulo: "Assault Bike: cardio de alta intensidad",
+    tipo: "Actividad",
+    descripcion:
+      "Utilizo el assault bike (bicicleta de aire) como uno de mis ejercicios cardiovasculares al final de mis sesiones de gimnasio. Lo intercalo con el salto de lazo y la caminata inclinada para mantener variedad y trabajar diferentes sistemas energéticos.",
+    proposito:
+      "Quería incluir un cardio de alta intensidad que me permitiera mejorar mi capacidad cardiovascular en poco tiempo. El assault bike es uno de los ejercicios más exigentes y me ayuda a desarrollar resistencia mental además de física.",
+    evidencias: [imgAssaultBike],
+    desafiosHabilidades:
+      "El assault bike es extremadamente demandante: los primeros intentos fueron agotadores y me costaba completar intervalos cortos. Tuve que desarrollar tolerancia al esfuerzo máximo, control de la respiración y la mentalidad de empujar más allá de la incomodidad.",
+    reflexion:
+      "El assault bike me enseñó que el crecimiento real ocurre cuando estás incómodo. Cada sesión es una batalla mental tanto como física. Me ha hecho más resiliente y me ha demostrado que puedo soportar más de lo que creo, una lección que aplico fuera del gimnasio también.",
+    loNumero: "LO4",
+    loDemostracion:
+      "Mostré perseverancia al mantener el uso del assault bike como parte de mi rutina a pesar de ser el ejercicio que más me cuesta. No evité la incomodidad sino que la busqué como herramienta de crecimiento constante.",
+    tags: ["cardio", "intensidad", "resiliencia", "gimnasio"],
+    imagen: imgAssaultBike,
+  },
 ];
 
 export const evidenciasIniciales: Evidencia[] = [];
