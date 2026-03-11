@@ -11,6 +11,7 @@ import {
 import { ArrowRight, Sparkles, Dumbbell, Heart, CheckCircle2, Circle } from "lucide-react";
 import AnimatedSection from "@/components/AnimatedSection";
 import FeedbackSection from "@/components/FeedbackSection";
+import heroPhoto from "@/assets/perfil/hero-photo.jpeg";
 
 const tipoIcons: Record<TipoExperiencia, typeof Sparkles> = {
   Creatividad: Sparkles,
@@ -51,34 +52,42 @@ const HomePage = () => {
     <div className="min-h-screen">
       {/* Hero */}
       <section className="flex flex-col items-center justify-center px-4 py-24 text-center">
+        <motion.div
+          initial={{ opacity: 0, scale: 0.85, filter: "blur(12px)" }}
+          animate={{ opacity: 1, scale: 1, filter: "blur(0px)" }}
+          transition={{ duration: 0.7, ease: [0.25, 0.1, 0.25, 1] }}
+          className="mx-auto mb-6 h-32 w-32 overflow-hidden rounded-full border-2 border-primary shadow-lg shadow-primary/10"
+        >
+          <img src={heroPhoto} alt={perfilInicial.nombre} className="h-full w-full object-cover object-top" />
+        </motion.div>
         <motion.p
-          initial={{ opacity: 0, y: -10 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6 }}
+          initial={{ opacity: 0, y: -10, filter: "blur(6px)" }}
+          animate={{ opacity: 1, y: 0, filter: "blur(0px)" }}
+          transition={{ duration: 0.6, delay: 0.15 }}
           className="mb-4 text-sm font-medium uppercase tracking-[0.3em] text-primary"
         >
           Programa CAS — IB
         </motion.p>
         <motion.h1
-          initial={{ opacity: 0, scale: 0.92 }}
-          animate={{ opacity: 1, scale: 1 }}
-          transition={{ duration: 0.7, delay: 0.1, ease: [0.25, 0.1, 0.25, 1] }}
+          initial={{ opacity: 0, scale: 0.92, filter: "blur(10px)" }}
+          animate={{ opacity: 1, scale: 1, filter: "blur(0px)" }}
+          transition={{ duration: 0.7, delay: 0.25, ease: [0.25, 0.1, 0.25, 1] }}
           className="mb-4 font-serif text-6xl tracking-tight sm:text-7xl"
         >
           Portafolio <span className="text-primary">CAS</span>
         </motion.h1>
         <motion.p
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          transition={{ duration: 0.5, delay: 0.3 }}
+          initial={{ opacity: 0, filter: "blur(6px)" }}
+          animate={{ opacity: 1, filter: "blur(0px)" }}
+          transition={{ duration: 0.5, delay: 0.4 }}
           className="max-w-md text-lg text-muted-foreground"
         >
           {perfilInicial.nombre}
         </motion.p>
         <motion.div
-          initial={{ opacity: 0, y: 16 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.5, delay: 0.5 }}
+          initial={{ opacity: 0, y: 16, filter: "blur(6px)" }}
+          animate={{ opacity: 1, y: 0, filter: "blur(0px)" }}
+          transition={{ duration: 0.5, delay: 0.55 }}
           className="mt-10 flex flex-wrap justify-center gap-4"
         >
           {(["Creatividad", "Actividad", "Servicio"] as TipoExperiencia[]).map(
@@ -142,8 +151,8 @@ const HomePage = () => {
               return (
                 <motion.div
                   key={lo}
-                  initial={{ opacity: 0, x: i % 2 === 0 ? -20 : 20 }}
-                  whileInView={{ opacity: 1, x: 0 }}
+                  initial={{ opacity: 0, x: i % 2 === 0 ? -20 : 20, filter: "blur(6px)" }}
+                  whileInView={{ opacity: 1, x: 0, filter: "blur(0px)" }}
                   viewport={{ once: true }}
                   transition={{ duration: 0.4, delay: i * 0.05 }}
                 >
@@ -187,8 +196,8 @@ const HomePage = () => {
                 return (
                   <motion.div
                     key={exp.id}
-                    initial={{ opacity: 0, x: -20 }}
-                    whileInView={{ opacity: 1, x: 0 }}
+                    initial={{ opacity: 0, x: -20, filter: "blur(6px)" }}
+                    whileInView={{ opacity: 1, x: 0, filter: "blur(0px)" }}
                     viewport={{ once: true }}
                     transition={{ duration: 0.4, delay: i * 0.06 }}
                   >

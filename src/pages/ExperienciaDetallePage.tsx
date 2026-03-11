@@ -43,26 +43,20 @@ const ExperienciaDetallePage = () => {
         <ArrowLeft className="h-4 w-4" /> Volver a experiencias
       </Link>
 
-      {/* Hero image */}
       {experiencia.imagen && (
         <motion.div
-          initial={{ opacity: 0, scale: 0.97 }}
-          animate={{ opacity: 1, scale: 1 }}
-          transition={{ duration: 0.5 }}
+          initial={{ opacity: 0, scale: 0.97, filter: "blur(10px)" }}
+          animate={{ opacity: 1, scale: 1, filter: "blur(0px)" }}
+          transition={{ duration: 0.6 }}
           className="mb-8 overflow-hidden rounded-xl"
         >
-          <img
-            src={experiencia.imagen}
-            alt={experiencia.titulo}
-            className="w-full h-auto rounded-xl"
-          />
+          <img src={experiencia.imagen} alt={experiencia.titulo} className="w-full h-auto rounded-xl" />
         </motion.div>
       )}
 
-      {/* Encabezado */}
       <motion.div
-        initial={{ opacity: 0, y: 16 }}
-        animate={{ opacity: 1, y: 0 }}
+        initial={{ opacity: 0, y: 16, filter: "blur(8px)" }}
+        animate={{ opacity: 1, y: 0, filter: "blur(0px)" }}
         transition={{ duration: 0.5, delay: 0.1 }}
         className="mb-8"
       >
@@ -78,10 +72,7 @@ const ExperienciaDetallePage = () => {
         {experiencia.tags && experiencia.tags.length > 0 && (
           <div className="mt-3 flex flex-wrap gap-1.5">
             {experiencia.tags.map((tag) => (
-              <span
-                key={tag}
-                className="rounded-full bg-secondary px-2.5 py-0.5 text-xs text-muted-foreground"
-              >
+              <span key={tag} className="rounded-full bg-secondary px-2.5 py-0.5 text-xs text-muted-foreground">
                 {tag}
               </span>
             ))}
@@ -89,43 +80,35 @@ const ExperienciaDetallePage = () => {
         )}
       </motion.div>
 
-      {/* Secciones */}
       <div className="space-y-6">
         {sections.map(({ icon: Icon, title, content }, i) => (
           <motion.div
             key={title}
-            initial={{ opacity: 0, y: 16 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.4, delay: 0.2 + i * 0.08 }}
+            initial={{ opacity: 0, y: 16, filter: "blur(8px)" }}
+            animate={{ opacity: 1, y: 0, filter: "blur(0px)" }}
+            transition={{ duration: 0.4, delay: 0.2 + i * 0.1 }}
             className="rounded-lg border bg-card p-5"
           >
             <h2 className="mb-2 flex items-center gap-2 font-serif text-lg">
               <Icon className="h-4 w-4 text-primary" />
               {title}
             </h2>
-            <p className="text-sm leading-relaxed text-muted-foreground whitespace-pre-line">
-              {content}
-            </p>
+            <p className="text-sm leading-relaxed text-muted-foreground whitespace-pre-line">{content}</p>
           </motion.div>
         ))}
 
-        {/* LO */}
         <motion.div
-          initial={{ opacity: 0, y: 16 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.4, delay: 0.55 }}
+          initial={{ opacity: 0, y: 16, filter: "blur(8px)" }}
+          animate={{ opacity: 1, y: 0, filter: "blur(0px)" }}
+          transition={{ duration: 0.4, delay: 0.6 }}
           className="rounded-lg border border-primary/20 bg-primary/5 p-5"
         >
           <h2 className="mb-2 flex items-center gap-2 font-serif text-lg">
             <BookOpen className="h-4 w-4 text-primary" />
             Resultado de Aprendizaje — {experiencia.loNumero}
           </h2>
-          <p className="mb-2 text-sm font-medium">
-            {LO_DESCRIPCIONES[experiencia.loNumero]}
-          </p>
-          <p className="text-sm leading-relaxed text-muted-foreground">
-            {experiencia.loDemostracion}
-          </p>
+          <p className="mb-2 text-sm font-medium">{LO_DESCRIPCIONES[experiencia.loNumero]}</p>
+          <p className="text-sm leading-relaxed text-muted-foreground">{experiencia.loDemostracion}</p>
         </motion.div>
       </div>
     </div>
