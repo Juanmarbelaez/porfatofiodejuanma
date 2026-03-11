@@ -97,8 +97,29 @@ import imgGimnasio from "@/assets/experiencias/entrenamiento-gimnasio.jpeg";
 import imgPodcast from "@/assets/experiencias/podcast-dayana.jpeg";
 import imgMacroproyecto from "@/assets/experiencias/macroproyecto-colombia.png";
 import imgFundamental from "@/assets/experiencias/prelanzamiento-fundamental.jpeg";
+import imgNutricion from "@/assets/experiencias/certificacion-nutricion.jpeg";
 
 export const experienciasIniciales: Experiencia[] = [
+  {
+    id: "certificacion-nutricion",
+    fechaPeriodo: "1 de septiembre de 2025 – 13 de marzo de 2026",
+    titulo: "Certificación en Nutrición Moderna 2.0",
+    tipo: "Creatividad",
+    descripcion:
+      "Cursé la Certificación en Nutrición Moderna 2.0 del Dr. Guillermo Rodríguez Navarrete (Nutri Guillermo), un programa extenso que abarca alimentación, sueño, ritmos circadianos, suplementación y hábitos de salud basados en evidencia científica.",
+    proposito:
+      "Quería profundizar mi conocimiento en nutrición más allá de lo superficial. Como alguien que entrena y busca optimizar su rendimiento y salud, sentí la necesidad de formarme con un profesional serio para tomar decisiones informadas sobre mi alimentación y poder compartir ese conocimiento con otros.",
+    evidencias: [imgNutricion],
+    desafiosHabilidades:
+      "El reto fue mantener el ritmo de estudio durante meses, compaginando las lecciones con el colegio y mis otras actividades. Desarrollé habilidades de autogestión del aprendizaje, pensamiento crítico para evaluar información nutricional y capacidad de síntesis para aplicar conceptos complejos a mi día a día.",
+    reflexion:
+      "Esta certificación cambió completamente mi forma de ver la nutrición. Aprendí que muchas creencias populares sobre alimentación no tienen respaldo científico y que la salud real se construye con hábitos sostenibles, no con dietas extremas. Me siento más seguro para tomar decisiones sobre mi alimentación y para orientar a personas cercanas con información real.",
+    loNumero: "LO2",
+    loDemostracion:
+      "Emprendí el desafío de formarme en un área nueva fuera del ámbito escolar, completando más de 270 lecciones de contenido especializado. Desarrollé nuevas habilidades de análisis nutricional, comprensión de procesos biológicos y aplicación práctica de conocimientos en mi rutina diaria.",
+    tags: ["nutrición", "salud", "formación", "autodidacta"],
+    imagen: imgNutricion,
+  },
   {
     id: "representante-curso",
     fechaPeriodo: "23 de octubre de 2025 (año escolar 2025–2026)",
