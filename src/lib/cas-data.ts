@@ -104,6 +104,7 @@ import imgKickboxing from "@/assets/experiencias/kickboxing.jpeg";
 import imgLazo from "@/assets/experiencias/saltar-lazo.jpeg";
 import imgAssaultBike from "@/assets/experiencias/assault-bike.jpeg";
 import imgSegundoLanzamiento from "@/assets/experiencias/segundo-lanzamiento-fundamental.jpeg";
+import imgLlamadasPreguntas from "@/assets/experiencias/llamadas-preguntas-respuestas.jpeg";
 
 export const experienciasIniciales: Experiencia[] = [
   {
