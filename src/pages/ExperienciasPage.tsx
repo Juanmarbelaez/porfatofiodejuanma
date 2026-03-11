@@ -1,13 +1,7 @@
 import { experienciasIniciales, TipoExperiencia } from "@/lib/cas-data";
 import { Link } from "react-router-dom";
 import { TypeBadge, LOBadge } from "@/components/CASBadges";
-import { Calendar, ArrowRight, Sparkles, Dumbbell, Heart } from "lucide-react";
-
-const tipoIcons: Record<TipoExperiencia, typeof Sparkles> = {
-  Creatividad: Sparkles,
-  Actividad: Dumbbell,
-  Servicio: Heart,
-};
+import { Calendar } from "lucide-react";
 
 const ExperienciasPage = () => {
   const experiencias = experienciasIniciales;
