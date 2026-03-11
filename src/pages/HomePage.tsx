@@ -71,7 +71,7 @@ const HomePage = () => {
                     {counts[tipo]}
                   </span>
                   <span className="text-xs text-muted-foreground">{tipo}</span>
-                </div>
+                </Link>
               );
             }
           )}
