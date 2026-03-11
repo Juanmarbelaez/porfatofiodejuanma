@@ -111,12 +111,15 @@ const HomePage = () => {
         <div className="grid gap-3 sm:grid-cols-2">
           {allLOs.map((lo) => {
             const cubierto = losUsados.has(lo);
+            const Wrapper = cubierto ? Link : "div" as any;
+            const wrapperProps = cubierto ? { to: `/evidencias#${lo}` } : {};
             return (
-              <div
+              <Wrapper
                 key={lo}
-                className={`flex items-start gap-3 rounded-lg border p-4 text-sm ${
+                {...wrapperProps}
+                className={`flex items-start gap-3 rounded-lg border p-4 text-sm transition-colors ${
                   cubierto
-                    ? "border-primary/30 bg-primary/5"
+                    ? "border-primary/30 bg-primary/5 hover:border-primary/60 cursor-pointer"
                     : "border-border/50 bg-card"
                 }`}
               >
@@ -131,7 +134,7 @@ const HomePage = () => {
                     {LO_DESCRIPCIONES[lo]}
                   </span>
                 </div>
-              </div>
+              </Wrapper>
             );
           })}
         </div>
