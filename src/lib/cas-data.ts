@@ -102,6 +102,7 @@ import imgCaminatas from "@/assets/experiencias/caminatas-domingos.jpeg";
 import imgWalkingpad from "@/assets/experiencias/walkingpad.jpeg";
 import imgKickboxing from "@/assets/experiencias/kickboxing.jpeg";
 import imgLazo from "@/assets/experiencias/saltar-lazo.jpeg";
+import imgAssaultBike from "@/assets/experiencias/assault-bike.jpeg";
 import imgSegundoLanzamiento from "@/assets/experiencias/segundo-lanzamiento-fundamental.jpeg";
 
 export const experienciasIniciales: Experiencia[] = [
