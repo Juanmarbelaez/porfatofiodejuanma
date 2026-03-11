@@ -209,7 +209,7 @@ export const experienciasIniciales: Experiencia[] = [
   },
   {
     id: "certificacion-nutricion",
-    fechaPeriodo: "Septiembre de 2025 – marzo de 2026",
+    fechaPeriodo: "Junio de 2025 – marzo de 2026",
     titulo: "Certificación en Nutrición Moderna 2.0",
     tipo: "Creatividad",
     descripcion:
