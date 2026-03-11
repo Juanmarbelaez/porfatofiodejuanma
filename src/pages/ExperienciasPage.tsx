@@ -1,5 +1,6 @@
+import { useEffect } from "react";
 import { experienciasIniciales, TipoExperiencia } from "@/lib/cas-data";
-import { Link } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 import { motion } from "framer-motion";
 import { TypeBadge, LOBadge } from "@/components/CASBadges";
 import { Calendar, Sparkles, Dumbbell, Heart } from "lucide-react";
