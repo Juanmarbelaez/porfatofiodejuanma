@@ -270,7 +270,7 @@ export const experienciasIniciales: Experiencia[] = [
   {
     id: "podcast-dayana",
     fechaPeriodo: "Noviembre de 2025",
-    titulo: "Podcast con la Dra. Dayana (Yogui) Herrera",
+    titulo: "Podcast con la Dra. Dayana Herrera (Dra. Yogui)",
     tipo: "Creatividad",
     descripcion:
       "Fui host/entrevistador; grabación en la terraza de la casa de Juan José; equipo apoyó grabación y Nicolás editó; guié la conversación y estructuré preguntas sobre entrenamiento, nutrición y estilo de vida.",
