@@ -109,28 +109,6 @@ const ExperienciaDetallePage = () => {
           </div>
         ))}
 
-        {/* Evidencias */}
-        <div className="rounded-lg border bg-card p-5">
-          <h2 className="mb-2 flex items-center gap-2 font-serif text-lg">
-            <Paperclip className="h-4 w-4 text-primary" />
-            Evidencias
-          </h2>
-          {experiencia.evidencias.length > 0 ? (
-            <ul className="space-y-2">
-              {experiencia.evidencias.map((ev, i) => (
-                <li key={i} className="text-sm text-primary hover:underline">
-                  <a href={ev} target="_blank" rel="noopener noreferrer">
-                    {ev}
-                  </a>
-                </li>
-              ))}
-            </ul>
-          ) : (
-            <p className="text-sm text-muted-foreground italic">
-              Sin evidencias adjuntas aún.
-            </p>
-          )}
-        </div>
 
         {/* LO */}
         <div className="rounded-lg border border-primary/20 bg-primary/5 p-5">
