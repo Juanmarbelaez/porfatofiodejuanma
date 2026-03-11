@@ -108,68 +108,8 @@ import imgLlamadasPreguntas from "@/assets/experiencias/llamadas-preguntas-respu
 
 export const experienciasIniciales: Experiencia[] = [
   {
-    id: "certificacion-nutricion",
-    fechaPeriodo: "1 de septiembre de 2025 – 13 de marzo de 2026",
-    titulo: "Certificación en Nutrición Moderna 2.0",
-    tipo: "Creatividad",
-    descripcion:
-      "Cursé la Certificación en Nutrición Moderna 2.0 del Dr. Guillermo Rodríguez Navarrete (Nutri Guillermo), un programa extenso que abarca alimentación, sueño, ritmos circadianos, suplementación y hábitos de salud basados en evidencia científica.",
-    proposito:
-      "Quería profundizar mi conocimiento en nutrición más allá de lo superficial. Como alguien que entrena y busca optimizar su rendimiento y salud, sentí la necesidad de formarme con un profesional serio para tomar decisiones informadas sobre mi alimentación y poder compartir ese conocimiento con otros.",
-    evidencias: [imgNutricion],
-    desafiosHabilidades:
-      "El reto fue mantener el ritmo de estudio durante meses, compaginando las lecciones con el colegio y mis otras actividades. Desarrollé habilidades de autogestión del aprendizaje, pensamiento crítico para evaluar información nutricional y capacidad de síntesis para aplicar conceptos complejos a mi día a día.",
-    reflexion:
-      "Esta certificación cambió completamente mi forma de ver la nutrición. Aprendí que muchas creencias populares sobre alimentación no tienen respaldo científico y que la salud real se construye con hábitos sostenibles, no con dietas extremas. Me siento más seguro para tomar decisiones sobre mi alimentación y para orientar a personas cercanas con información real.",
-    loNumero: "LO2",
-    loDemostracion:
-      "Emprendí el desafío de formarme en un área nueva fuera del ámbito escolar, completando más de 270 lecciones de contenido especializado. Desarrollé nuevas habilidades de análisis nutricional, comprensión de procesos biológicos y aplicación práctica de conocimientos en mi rutina diaria.",
-    tags: ["nutrición", "salud", "formación", "autodidacta"],
-    imagen: imgNutricion,
-  },
-  {
-    id: "representante-curso",
-    fechaPeriodo: "23 de octubre de 2025 (año escolar 2025–2026)",
-    titulo: "Representante del curso (Décimo B)",
-    tipo: "Servicio",
-    descripcion:
-      "Actué como enlace entre estudiantes y docentes; comuniqué información, coordiné actividades y apoyé la convivencia del grupo.",
-    proposito:
-      "Quería asumir un rol donde pudiera servir a mis compañeros de forma directa. Me interesaba demostrarme a mí mismo que podía representar a un grupo con responsabilidad, escuchar sus necesidades y comunicarlas de manera clara a los profesores y coordinadores.",
-    evidencias: [imgRepresentante],
-    desafiosHabilidades:
-      "El mayor desafío fue aprender a manejar opiniones distintas dentro del grupo sin tomar partido. Desarrollé habilidades de escucha activa, mediación y comunicación asertiva. También aprendí a organizar mi tiempo para cumplir con las responsabilidades del cargo sin descuidar lo académico.",
-    reflexion:
-      "Ser representante me mostró que liderar no es imponer, sino escuchar y actuar. Aprendí que la confianza del grupo se gana con consistencia y transparencia. Me di cuenta de que tengo facilidad para comunicar, pero que necesito mejorar en no tomar las cosas de forma personal cuando hay desacuerdos.",
-    loNumero: "LO1",
-    loDemostracion:
-      "Identifiqué que mi fortaleza es la comunicación directa y mi capacidad de conectar con las personas, pero también reconocí que necesito trabajar en mi paciencia y en no reaccionar impulsivamente ante situaciones de tensión en el grupo.",
-    tags: ["liderazgo", "servicio", "comunicación"],
-    imagen: imgRepresentante,
-  },
-  {
-    id: "presidente-comite",
-    fechaPeriodo: "23 de octubre de 2025",
-    titulo: "Presidente del Comité Escolar de Convivencia",
-    tipo: "Servicio",
-    descripcion:
-      "Lideré reuniones, apoyé mediación de conflictos y colaboré con convivencia/coordinación para mejorar el ambiente escolar.",
-    proposito:
-      "Quería involucrarme en algo que tuviera un impacto real en la convivencia del colegio. Sentía que podía aportar desde mi capacidad de escuchar y mediar, y quería entender mejor cómo funcionan los procesos de resolución de conflictos a nivel institucional.",
-    evidencias: [imgPresidente],
-    desafiosHabilidades:
-      "Tuve que aprender a ser imparcial en situaciones donde conocía a las personas involucradas. Desarrollé habilidades de mediación formal, toma de decisiones bajo presión y manejo de información confidencial. También mejoré mi capacidad de dirigir reuniones de forma ordenada.",
-    reflexion:
-      "Esta experiencia me enseñó la importancia de la ética en el liderazgo. No siempre es fácil tomar la decisión correcta cuando hay presión social, pero aprendí que la justicia y la transparencia siempre deben ir primero. Me hizo más consciente de cómo mis acciones afectan a otros.",
-    loNumero: "LO7",
-    loDemostracion:
-      "Reconocí que en la mediación de conflictos las decisiones deben basarse en principios éticos y no en preferencias personales. Consideré las consecuencias de cada acción y busqué siempre la solución más justa para todas las partes involucradas.",
-    tags: ["liderazgo", "ética", "convivencia"],
-    imagen: imgPresidente,
-  },
-  {
     id: "entrenamiento-gimnasio",
-    fechaPeriodo: "3 de junio de 2023 – (continúa)",
+    fechaPeriodo: "Junio de 2023 – (continúa)",
     titulo: "Entrenamiento constante en el gimnasio",
     tipo: "Actividad",
     descripcion:
@@ -186,66 +126,6 @@ export const experienciasIniciales: Experiencia[] = [
       "Demostré perseverancia al mantener mi rutina de entrenamiento durante más de dos años de forma ininterrumpida, adaptándome a cambios de horario, periodos académicos intensos y momentos de baja motivación sin abandonar el compromiso.",
     tags: ["disciplina", "salud", "perseverancia"],
     imagen: imgGimnasio,
-  },
-  {
-    id: "podcast-dayana",
-    fechaPeriodo: "8 de noviembre de 2025",
-    titulo: "Podcast con la Dra. Dayana (Yogui) Herrera",
-    tipo: "Creatividad",
-    descripcion:
-      "Fui host/entrevistador; grabación en la terraza de la casa de Juan José; equipo apoyó grabación y Nicolás editó; guié la conversación y estructuré preguntas sobre entrenamiento, nutrición y estilo de vida.",
-    proposito:
-      "Quería crear contenido con valor real, no solo entretenimiento. Me propuse entrevistar a alguien con conocimiento profesional en un tema que me apasiona para aprender, practicar mis habilidades de comunicación y compartir ese conocimiento con una audiencia.",
-    evidencias: [imgPodcast],
-    desafiosHabilidades:
-      "El reto principal fue estructurar las preguntas de forma que la conversación fluyera naturalmente sin perder profundidad. También tuve que coordinar al equipo de grabación, manejar los tiempos y mantener la calma frente a la cámara. Mejoré mi capacidad de planificación y conducción de entrevistas.",
-    reflexion:
-      "Hacer este podcast me confirmó que me gusta comunicar y que tengo potencial para crear contenido educativo. Aprendí que la preparación previa es clave: mientras más investigo y planifico, más natural sale la conversación. También entendí que trabajar en equipo multiplica la calidad del resultado.",
-    loNumero: "LO3",
-    loDemostracion:
-      "Inicié el proyecto desde cero: contacté a la invitada, definí los temas, redacté el guion de preguntas, coordiné la logística de grabación con mi equipo y dirigí la entrevista de principio a fin.",
-    tags: ["creatividad", "podcast", "planificación"],
-    imagen: imgPodcast,
-  },
-  {
-    id: "macroproyecto-colombia",
-    fechaPeriodo: "22 de noviembre de 2025",
-    titulo: "Macroproyecto: Made in Colombia",
-    tipo: "Creatividad",
-    descripcion:
-      "Participé en la preparación del macroproyecto con enfoque en economía colombiana; realizamos una coreografía/presentación grupal y coordinamos vestuario y ensayos. Tema general: \"Colombia, tierra querida\".",
-    proposito:
-      "Quería involucrarme activamente en un proyecto del colegio que me permitiera trabajar con otros compañeros hacia un objetivo común. Me interesaba explorar la identidad colombiana desde un enfoque creativo y aprender a coordinar una presentación grupal.",
-    evidencias: [imgMacroproyecto],
-    desafiosHabilidades:
-      "Coordinar ensayos con un grupo grande fue complicado: no todos tenían la misma disponibilidad ni el mismo nivel de compromiso. Desarrollé habilidades de organización, negociación de tiempos y motivación de equipo. También aprendí a adaptarme cuando las cosas no salían como se habían planeado.",
-    reflexion:
-      "Esta experiencia me recordó que los mejores resultados se logran cuando cada persona aporta desde sus fortalezas. Aprendí a confiar en los demás y a soltar el control cuando era necesario. La presentación final fue el reflejo de un trabajo colectivo que requirió paciencia y comunicación constante.",
-    loNumero: "LO5",
-    loDemostracion:
-      "Trabajé de forma colaborativa con mi grupo, asumiendo tareas de coordinación y apoyando a otros en sus roles. Reconocí que el éxito de la presentación dependía de la integración de las habilidades de todos y no solo de las mías.",
-    tags: ["creatividad", "Colombia", "trabajo en equipo"],
-    imagen: imgMacroproyecto,
-  },
-  {
-    id: "prelanzamiento-fundamental",
-    fechaPeriodo: "25 de noviembre de 2025 (6:00–7:00 p. m.)",
-    titulo: "Pre-lanzamiento de Fundamental Academy",
-    tipo: "Creatividad",
-    descripcion:
-      "Presentación en vivo de ~1 hora por YouTube; estructuré el contenido y dirigí la transmisión para comunicar la propuesta de la comunidad privada e interactuar con la audiencia.",
-    proposito:
-      "Fundamental Academy es un proyecto personal que quiero construir con propósito. Este pre-lanzamiento era la oportunidad de presentar mi visión al público, practicar comunicación en vivo y validar si la propuesta conectaba con la audiencia.",
-    evidencias: [imgFundamental],
-    desafiosHabilidades:
-      "El mayor reto fue mantener la fluidez y seguridad durante una hora en vivo sin guion rígido. Tuve que improvisar respuestas a preguntas del chat y manejar la presión de estar transmitiendo en tiempo real. Mejoré mi capacidad de hablar en público, estructurar ideas sobre la marcha y conectar con una audiencia digital.",
-    reflexion:
-      "Este directo me enseñó que la preparación te da confianza, pero la práctica te da soltura. Aunque estuve nervioso al inicio, logré encontrar mi ritmo y entregar el mensaje con claridad. Me motiva seguir mejorando y hacer más transmisiones con mayor estructura y calidad.",
-    loNumero: "LO3",
-    loDemostracion:
-      "Planifiqué toda la transmisión desde la estructura del contenido hasta la logística técnica. Inicié el proyecto, definí los puntos clave, preparé el material visual y ejecuté la presentación en vivo de principio a fin.",
-    tags: ["creatividad", "emprendimiento", "YouTube"],
-    imagen: imgFundamental,
   },
   {
     id: "caminatas-domingos",
@@ -266,26 +146,6 @@ export const experienciasIniciales: Experiencia[] = [
       "Demostré perseverancia al sostener este hábito de forma ininterrumpida durante más de dos años, adaptándome a diferentes condiciones climáticas y de agenda sin abandonar el compromiso semanal.",
     tags: ["naturaleza", "familia", "hábito", "bienestar"],
     imagen: imgCaminatas,
-  },
-  {
-    id: "walkingpad",
-    fechaPeriodo: "2025 – (continúa)",
-    titulo: "WalkingPad: caminar mientras trabajo",
-    tipo: "Actividad",
-    descripcion:
-      "Compré una caminadora compacta (WalkingPad) para poder caminar mientras trabajo en mi contenido, mi negocio o mis estudios. Mi objetivo diario es alcanzar entre 10.000 y 12.000 pasos, manteniéndome activo incluso durante jornadas de trabajo sedentario.",
-    proposito:
-      "Quería encontrar una forma de mantenerme activo durante las horas que paso frente al computador. Sabía que el sedentarismo afecta la salud y la concentración, así que busqué una solución que me permitiera moverme sin sacrificar productividad.",
-    evidencias: [imgWalkingpad],
-    desafiosHabilidades:
-      "Al principio fue difícil concentrarme en tareas complejas mientras caminaba. Tuve que adaptar mi velocidad y aprender a gestionar mi atención en movimiento. Desarrollé mejor capacidad de multitarea y optimicé mis rutinas diarias para incluir más movimiento.",
-    reflexion:
-      "El WalkingPad me demostró que la salud y la productividad no son opuestas. Caminar mientras trabajo me mantiene más enfocado, con más energía y menos estrés. Es un cambio pequeño en mi entorno que tuvo un impacto grande en mi día a día.",
-    loNumero: "LO2",
-    loDemostracion:
-      "Emprendí el desafío de integrar movimiento constante en mi rutina de trabajo, desarrollando nuevas habilidades de concentración en movimiento y gestión de tiempo para cumplir mi meta diaria de pasos sin reducir mi productividad.",
-    tags: ["salud", "productividad", "hábito", "innovación"],
-    imagen: imgWalkingpad,
   },
   {
     id: "kickboxing",
@@ -348,28 +208,148 @@ export const experienciasIniciales: Experiencia[] = [
     imagen: imgAssaultBike,
   },
   {
-    id: "segundo-lanzamiento-fundamental",
-    fechaPeriodo: "17 de diciembre de 2025",
-    titulo: "Segundo lanzamiento de Fundamental Academy",
-    tipo: "Servicio",
+    id: "walkingpad",
+    fechaPeriodo: "2025 – (continúa)",
+    titulo: "WalkingPad: caminar mientras trabajo",
+    tipo: "Actividad",
     descripcion:
-      "Organicé y ejecuté una dinámica de lista de espera para dar a las personas acceso anticipado y exclusivo a la comunidad privada de Fundamental Academy. Esta estrategia permitió generar expectativa, captar interesados comprometidos y posicionar el proyecto como un espacio de valor donde se ofrece asesoramiento y contenido premium a través de una suscripción.",
+      "Compré una caminadora compacta (WalkingPad) para poder caminar mientras trabajo en mi contenido, mi negocio o mis estudios. Mi objetivo diario es alcanzar entre 10.000 y 12.000 pasos, manteniéndome activo incluso durante jornadas de trabajo sedentario.",
     proposito:
-      "Quería validar que había demanda real para Fundamental Academy antes de abrirlo al público general. También buscaba crear un modelo sostenible donde pudiera ofrecer valor real sin depender de mi disponibilidad ilimitada de tiempo. Entendí que cobrar por un servicio no es egoísta; es una forma de garantizar compromiso mutuo y poder entregar contenido de mayor calidad.",
-    evidencias: [imgSegundoLanzamiento],
+      "Quería encontrar una forma de mantenerme activo durante las horas que paso frente al computador. Sabía que el sedentarismo afecta la salud y la concentración, así que busqué una solución que me permitiera moverme sin sacrificar productividad.",
+    evidencias: [imgWalkingpad],
     desafiosHabilidades:
-      "El mayor desafío fue diseñar una oferta que sintiera justa tanto para mí como para los interesados: suficientemente accesible para generar inscripciones, pero lo suficientemente valiosa para justificar el precio. Desarrollé habilidades de marketing básico, comunicación de valor y gestión de expectativas. También aprendí a comunicar el propósito del proyecto sin sonar comercial en exceso.",
+      "Al principio fue difícil concentrarme en tareas complejas mientras caminaba. Tuve que adaptar mi velocidad y aprender a gestionar mi atención en movimiento. Desarrollé mejor capacidad de multitarea y optimicé mis rutinas diarias para incluir más movimiento.",
     reflexion:
-      "Esta experiencia me enseñó que el servicio genuino requiere sostenibilidad económica. No puedo ayudar a todos gratis todo el tiempo, porque eso agota mi capacidad de crear valor. Al cobrar una suscripción, no solo obtengo recursos para mejorar el proyecto, sino que filtro a las personas realmente comprometidas con su crecimiento. Aprendí que la ética del emprendimiento está en cumplir lo prometido y entregar siempre más valor del que cuesta la inversión.",
+      "El WalkingPad me demostró que la salud y la productividad no son opuestas. Caminar mientras trabajo me mantiene más enfocado, con más energía y menos estrés. Es un cambio pequeño en mi entorno que tuvo un impacto grande en mi día a día.",
     loNumero: "LO2",
     loDemostracion:
-      "Emprendí el desafío de transformar Fundamental Academy de una idea a un servicio concreto con estructura de membresía. Desarrollé nuevas habilidades de marketing, estrategia de lanzamiento, comunicación comercial con ética, y gestión de expectativas de clientes potenciales.",
-    tags: ["servicio", "emprendimiento", "marketing", "comunidad"],
-    imagen: imgSegundoLanzamiento,
+      "Emprendí el desafío de integrar movimiento constante en mi rutina de trabajo, desarrollando nuevas habilidades de concentración en movimiento y gestión de tiempo para cumplir mi meta diaria de pasos sin reducir mi productividad.",
+    tags: ["salud", "productividad", "hábito", "innovación"],
+    imagen: imgWalkingpad,
+  },
+  {
+    id: "certificacion-nutricion",
+    fechaPeriodo: "Septiembre de 2025 – marzo de 2026",
+    titulo: "Certificación en Nutrición Moderna 2.0",
+    tipo: "Creatividad",
+    descripcion:
+      "Cursé la Certificación en Nutrición Moderna 2.0 del Dr. Guillermo Rodríguez Navarrete (Nutri Guillermo), un programa extenso que abarca alimentación, sueño, ritmos circadianos, suplementación y hábitos de salud basados en evidencia científica.",
+    proposito:
+      "Quería profundizar mi conocimiento en nutrición más allá de lo superficial. Como alguien que entrena y busca optimizar su rendimiento y salud, sentí la necesidad de formarme con un profesional serio para tomar decisiones informadas sobre mi alimentación y poder compartir ese conocimiento con otros.",
+    evidencias: [imgNutricion],
+    desafiosHabilidades:
+      "El reto fue mantener el ritmo de estudio durante meses, compaginando las lecciones con el colegio y mis otras actividades. Desarrollé habilidades de autogestión del aprendizaje, pensamiento crítico para evaluar información nutricional y capacidad de síntesis para aplicar conceptos complejos a mi día a día.",
+    reflexion:
+      "Esta certificación cambió completamente mi forma de ver la nutrición. Aprendí que muchas creencias populares sobre alimentación no tienen respaldo científico y que la salud real se construye con hábitos sostenibles, no con dietas extremas. Me siento más seguro para tomar decisiones sobre mi alimentación y para orientar a personas cercanas con información real.",
+    loNumero: "LO2",
+    loDemostracion:
+      "Emprendí el desafío de formarme en un área nueva fuera del ámbito escolar, completando más de 270 lecciones de contenido especializado. Desarrollé nuevas habilidades de análisis nutricional, comprensión de procesos biológicos y aplicación práctica de conocimientos en mi rutina diaria.",
+    tags: ["nutrición", "salud", "formación", "autodidacta"],
+    imagen: imgNutricion,
+  },
+  {
+    id: "representante-curso",
+    fechaPeriodo: "Octubre de 2025",
+    titulo: "Representante del curso (Décimo B)",
+    tipo: "Servicio",
+    descripcion:
+      "Actué como enlace entre estudiantes y docentes; comuniqué información, coordiné actividades y apoyé la convivencia del grupo.",
+    proposito:
+      "Quería asumir un rol donde pudiera servir a mis compañeros de forma directa. Me interesaba demostrarme a mí mismo que podía representar a un grupo con responsabilidad, escuchar sus necesidades y comunicarlas de manera clara a los profesores y coordinadores.",
+    evidencias: [imgRepresentante],
+    desafiosHabilidades:
+      "El mayor desafío fue aprender a manejar opiniones distintas dentro del grupo sin tomar partido. Desarrollé habilidades de escucha activa, mediación y comunicación asertiva. También aprendí a organizar mi tiempo para cumplir con las responsabilidades del cargo sin descuidar lo académico.",
+    reflexion:
+      "Ser representante me mostró que liderar no es imponer, sino escuchar y actuar. Aprendí que la confianza del grupo se gana con consistencia y transparencia. Me di cuenta de que tengo facilidad para comunicar, pero que necesito mejorar en no tomar las cosas de forma personal cuando hay desacuerdos.",
+    loNumero: "LO1",
+    loDemostracion:
+      "Identifiqué que mi fortaleza es la comunicación directa y mi capacidad de conectar con las personas, pero también reconocí que necesito trabajar en mi paciencia y en no reaccionar impulsivamente ante situaciones de tensión en el grupo.",
+    tags: ["liderazgo", "servicio", "comunicación"],
+    imagen: imgRepresentante,
+  },
+  {
+    id: "presidente-comite",
+    fechaPeriodo: "Octubre de 2025",
+    titulo: "Presidente del Comité Escolar de Convivencia",
+    tipo: "Servicio",
+    descripcion:
+      "Lideré reuniones, apoyé mediación de conflictos y colaboré con convivencia/coordinación para mejorar el ambiente escolar.",
+    proposito:
+      "Quería involucrarme en algo que tuviera un impacto real en la convivencia del colegio. Sentía que podía aportar desde mi capacidad de escuchar y mediar, y quería entender mejor cómo funcionan los procesos de resolución de conflictos a nivel institucional.",
+    evidencias: [imgPresidente],
+    desafiosHabilidades:
+      "Tuve que aprender a ser imparcial en situaciones donde conocía a las personas involucradas. Desarrollé habilidades de mediación formal, toma de decisiones bajo presión y manejo de información confidencial. También mejoré mi capacidad de dirigir reuniones de forma ordenada.",
+    reflexion:
+      "Esta experiencia me enseñó la importancia de la ética en el liderazgo. No siempre es fácil tomar la decisión correcta cuando hay presión social, pero aprendí que la justicia y la transparencia siempre deben ir primero. Me hizo más consciente de cómo mis acciones afectan a otros.",
+    loNumero: "LO7",
+    loDemostracion:
+      "Reconocí que en la mediación de conflictos las decisiones deben basarse en principios éticos y no en preferencias personales. Consideré las consecuencias de cada acción y busqué siempre la solución más justa para todas las partes involucradas.",
+    tags: ["liderazgo", "ética", "convivencia"],
+    imagen: imgPresidente,
+  },
+  {
+    id: "podcast-dayana",
+    fechaPeriodo: "Noviembre de 2025",
+    titulo: "Podcast con la Dra. Dayana (Yogui) Herrera",
+    tipo: "Creatividad",
+    descripcion:
+      "Fui host/entrevistador; grabación en la terraza de la casa de Juan José; equipo apoyó grabación y Nicolás editó; guié la conversación y estructuré preguntas sobre entrenamiento, nutrición y estilo de vida.",
+    proposito:
+      "Quería crear contenido con valor real, no solo entretenimiento. Me propuse entrevistar a alguien con conocimiento profesional en un tema que me apasiona para aprender, practicar mis habilidades de comunicación y compartir ese conocimiento con una audiencia.",
+    evidencias: [imgPodcast],
+    desafiosHabilidades:
+      "El reto principal fue estructurar las preguntas de forma que la conversación fluyera naturalmente sin perder profundidad. También tuve que coordinar al equipo de grabación, manejar los tiempos y mantener la calma frente a la cámara. Mejoré mi capacidad de planificación y conducción de entrevistas.",
+    reflexion:
+      "Hacer este podcast me confirmó que me gusta comunicar y que tengo potencial para crear contenido educativo. Aprendí que la preparación previa es clave: mientras más investigo y planifico, más natural sale la conversación. También entendí que trabajar en equipo multiplica la calidad del resultado.",
+    loNumero: "LO3",
+    loDemostracion:
+      "Inicié el proyecto desde cero: contacté a la invitada, definí los temas, redacté el guion de preguntas, coordiné la logística de grabación con mi equipo y dirigí la entrevista de principio a fin.",
+    tags: ["creatividad", "podcast", "planificación"],
+    imagen: imgPodcast,
+  },
+  {
+    id: "macroproyecto-colombia",
+    fechaPeriodo: "Noviembre de 2025",
+    titulo: "Macroproyecto: Made in Colombia",
+    tipo: "Creatividad",
+    descripcion:
+      "Participé en la preparación del macroproyecto con enfoque en economía colombiana; realizamos una coreografía/presentación grupal y coordinamos vestuario y ensayos. Tema general: \"Colombia, tierra querida\".",
+    proposito:
+      "Quería involucrarme activamente en un proyecto del colegio que me permitiera trabajar con otros compañeros hacia un objetivo común. Me interesaba explorar la identidad colombiana desde un enfoque creativo y aprender a coordinar una presentación grupal.",
+    evidencias: [imgMacroproyecto],
+    desafiosHabilidades:
+      "Coordinar ensayos con un grupo grande fue complicado: no todos tenían la misma disponibilidad ni el mismo nivel de compromiso. Desarrollé habilidades de organización, negociación de tiempos y motivación de equipo. También aprendí a adaptarme cuando las cosas no salían como se habían planeado.",
+    reflexion:
+      "Esta experiencia me recordó que los mejores resultados se logran cuando cada persona aporta desde sus fortalezas. Aprendí a confiar en los demás y a soltar el control cuando era necesario. La presentación final fue el reflejo de un trabajo colectivo que requirió paciencia y comunicación constante.",
+    loNumero: "LO5",
+    loDemostracion:
+      "Trabajé de forma colaborativa con mi grupo, asumiendo tareas de coordinación y apoyando a otros en sus roles. Reconocí que el éxito de la presentación dependía de la integración de las habilidades de todos y no solo de las mías.",
+    tags: ["creatividad", "Colombia", "trabajo en equipo"],
+    imagen: imgMacroproyecto,
+  },
+  {
+    id: "prelanzamiento-fundamental",
+    fechaPeriodo: "Noviembre de 2025",
+    titulo: "Pre-lanzamiento de Fundamental Academy",
+    tipo: "Creatividad",
+    descripcion:
+      "Presentación en vivo de ~1 hora por YouTube; estructuré el contenido y dirigí la transmisión para comunicar la propuesta de la comunidad privada e interactuar con la audiencia.",
+    proposito:
+      "Fundamental Academy es un proyecto personal que quiero construir con propósito. Este pre-lanzamiento era la oportunidad de presentar mi visión al público, practicar comunicación en vivo y validar si la propuesta conectaba con la audiencia.",
+    evidencias: [imgFundamental],
+    desafiosHabilidades:
+      "El mayor reto fue mantener la fluidez y seguridad durante una hora en vivo sin guion rígido. Tuve que improvisar respuestas a preguntas del chat y manejar la presión de estar transmitiendo en tiempo real. Mejoré mi capacidad de hablar en público, estructurar ideas sobre la marcha y conectar con una audiencia digital.",
+    reflexion:
+      "Este directo me enseñó que la preparación te da confianza, pero la práctica te da soltura. Aunque estuve nervioso al inicio, logré encontrar mi ritmo y entregar el mensaje con claridad. Me motiva seguir mejorando y hacer más transmisiones con mayor estructura y calidad.",
+    loNumero: "LO3",
+    loDemostracion:
+      "Planifiqué toda la transmisión desde la estructura del contenido hasta la logística técnica. Inicié el proyecto, definí los puntos clave, preparé el material visual y ejecuté la presentación en vivo de principio a fin.",
+    tags: ["creatividad", "emprendimiento", "YouTube"],
+    imagen: imgFundamental,
   },
   {
     id: "llamadas-preguntas-respuestas",
-    fechaPeriodo: "Sábados desde noviembre de 2025 – (continúa)",
+    fechaPeriodo: "Noviembre de 2025 – (continúa)",
     titulo: "Llamadas de Preguntas y Respuestas en Fundamental Academy",
     tipo: "Servicio",
     descripcion:
@@ -386,6 +366,26 @@ export const experienciasIniciales: Experiencia[] = [
       "Demostré habilidades de trabajo colaborativo al crear y mantener un espacio donde la comunidad aprende mutuamente. Reconocí los beneficios de trabajar con otros: las preguntas de un miembro enriquecen a todos los presentes, y la interacción grupal genera un ambiente de apoyo que no podría lograr en formato individual.",
     tags: ["servicio", "comunidad", "asesoría", "liderazgo"],
     imagen: imgLlamadasPreguntas,
+  },
+  {
+    id: "segundo-lanzamiento-fundamental",
+    fechaPeriodo: "Diciembre de 2025",
+    titulo: "Segundo lanzamiento de Fundamental Academy",
+    tipo: "Servicio",
+    descripcion:
+      "Organicé y ejecuté una dinámica de lista de espera para dar a las personas acceso anticipado y exclusivo a la comunidad privada de Fundamental Academy. Esta estrategia permitió generar expectativa, captar interesados comprometidos y posicionar el proyecto como un espacio de valor donde se ofrece asesoramiento y contenido premium a través de una suscripción.",
+    proposito:
+      "Quería validar que había demanda real para Fundamental Academy antes de abrirlo al público general. También buscaba crear un modelo sostenible donde pudiera ofrecer valor real sin depender de mi disponibilidad ilimitada de tiempo. Entendí que cobrar por un servicio no es egoísta; es una forma de garantizar compromiso mutuo y poder entregar contenido de mayor calidad.",
+    evidencias: [imgSegundoLanzamiento],
+    desafiosHabilidades:
+      "El mayor desafío fue diseñar una oferta que sintiera justa tanto para mí como para los interesados: suficientemente accesible para generar inscripciones, pero lo suficientemente valiosa para justificar el precio. Desarrollé habilidades de marketing básico, comunicación de valor y gestión de expectativas. También aprendí a comunicar el propósito del proyecto sin sonar comercial en exceso.",
+    reflexion:
+      "Esta experiencia me enseñó que el servicio genuino requiere sostenibilidad económica. No puedo ayudar a todos gratis todo el tiempo, porque eso agota mi capacidad de crear valor. Al cobrar una suscripción, no solo obtengo recursos para mejorar el proyecto, sino que filtro a las personas realmente comprometidas con su crecimiento. Aprendí que la ética del emprendimiento está en cumplir lo prometido y entregar siempre más valor del que cuesta la inversión.",
+    loNumero: "LO2",
+    loDemostracion:
+      "Emprendí el desafío de transformar Fundamental Academy de una idea a un servicio concreto con estructura de membresía. Desarrollé nuevas habilidades de marketing, estrategia de lanzamiento, comunicación comercial con ética, y gestión de expectativas de clientes potenciales.",
+    tags: ["servicio", "emprendimiento", "marketing", "comunidad"],
+    imagen: imgSegundoLanzamiento,
   },
 ];
 
