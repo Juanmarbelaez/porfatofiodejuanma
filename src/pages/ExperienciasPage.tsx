@@ -28,11 +28,11 @@ const ExperienciasPage = () => {
               className="group block overflow-hidden rounded-xl border border-border/50 bg-card transition-all hover:border-primary/40 hover:shadow-lg hover:shadow-primary/5"
             >
               {exp.imagen && (
-                <div className="overflow-hidden">
+                <div className="aspect-square overflow-hidden">
                   <img
                     src={exp.imagen}
                     alt={exp.titulo}
-                    className="w-full h-auto transition-transform duration-500 group-hover:scale-105"
+                    className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
                   />
                 </div>
               )}
