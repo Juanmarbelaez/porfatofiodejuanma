@@ -253,7 +253,7 @@ export const experienciasIniciales: Experiencia[] = [
     titulo: "Presidente del Comité Escolar de Convivencia",
     tipo: "Servicio",
     descripcion:
-      "Lideré reuniones, apoyé mediación de conflictos y colaboré con convivencia/coordinación para mejorar el ambiente escolar.",
+      "Asistí a reuniones, apoyé mediación de conflictos y colaboré con convivencia/coordinación para mejorar el ambiente escolar.",
     proposito:
       "Quería involucrarme en algo que tuviera un impacto real en la convivencia del colegio. Sentía que podía aportar desde mi capacidad de escuchar y mediar, y quería entender mejor cómo funcionan los procesos de resolución de conflictos a nivel institucional.",
     evidencias: [imgPresidente],
