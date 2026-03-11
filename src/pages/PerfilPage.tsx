@@ -1,5 +1,6 @@
 import { perfilInicial } from "@/lib/cas-data";
-import { User, Target, Star, BookOpen, Compass, TrendingUp } from "lucide-react";
+import { Target, Star, BookOpen, Compass, TrendingUp } from "lucide-react";
+import profilePhoto from "@/assets/perfil/profile-photo.jpeg";
 
 const PerfilPage = () => {
   const perfil = perfilInicial;
