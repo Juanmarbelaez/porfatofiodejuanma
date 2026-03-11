@@ -189,7 +189,7 @@ export const experienciasIniciales: Experiencia[] = [
   },
   {
     id: "walkingpad",
-    fechaPeriodo: "2025 – (continúa)",
+    fechaPeriodo: "Febrero de 2025 – (continúa)",
     titulo: "WalkingPad: caminar mientras trabajo",
     tipo: "Actividad",
     descripcion:
