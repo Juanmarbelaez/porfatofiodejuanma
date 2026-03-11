@@ -348,7 +348,7 @@ export const experienciasIniciales: Experiencia[] = [
   },
   {
     id: "segundo-lanzamiento-fundamental",
-    fechaPeriodo: "Noviembre-diciembre de 2025",
+    fechaPeriodo: "17 de diciembre de 2025",
     titulo: "Segundo lanzamiento de Fundamental Academy",
     tipo: "Servicio",
     descripcion:
