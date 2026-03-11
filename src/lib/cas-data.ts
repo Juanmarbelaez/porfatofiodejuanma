@@ -103,6 +103,7 @@ import imgWalkingpad from "@/assets/experiencias/walkingpad.jpeg";
 import imgKickboxing from "@/assets/experiencias/kickboxing.jpeg";
 import imgLazo from "@/assets/experiencias/saltar-lazo.jpeg";
 import imgAssaultBike from "@/assets/experiencias/assault-bike.jpeg";
+import imgSegundoLanzamiento from "@/assets/experiencias/segundo-lanzamiento-fundamental.jpeg";
 
 export const experienciasIniciales: Experiencia[] = [
   {
@@ -344,6 +345,26 @@ export const experienciasIniciales: Experiencia[] = [
       "Mostré perseverancia al mantener el uso del assault bike como parte de mi rutina a pesar de ser el ejercicio que más me cuesta. No evité la incomodidad sino que la busqué como herramienta de crecimiento constante.",
     tags: ["cardio", "intensidad", "resiliencia", "gimnasio"],
     imagen: imgAssaultBike,
+  },
+  {
+    id: "segundo-lanzamiento-fundamental",
+    fechaPeriodo: "Noviembre-diciembre de 2025",
+    titulo: "Segundo lanzamiento de Fundamental Academy",
+    tipo: "Servicio",
+    descripcion:
+      "Organicé y ejecuté una dinámica de lista de espera para dar a las personas acceso anticipado y exclusivo a la comunidad privada de Fundamental Academy. Esta estrategia permitió generar expectativa, captar interesados comprometidos y posicionar el proyecto como un espacio de valor donde se ofrece asesoramiento y contenido premium a través de una suscripción.",
+    proposito:
+      "Quería validar que había demanda real para Fundamental Academy antes de abrirlo al público general. También buscaba crear un modelo sostenible donde pudiera ofrecer valor real sin depender de mi disponibilidad ilimitada de tiempo. Entendí que cobrar por un servicio no es egoísta; es una forma de garantizar compromiso mutuo y poder entregar contenido de mayor calidad.",
+    evidencias: [imgSegundoLanzamiento],
+    desafiosHabilidades:
+      "El mayor desafío fue diseñar una oferta que sintiera justa tanto para mí como para los interesados: suficientemente accesible para generar inscripciones, pero lo suficientemente valiosa para justificar el precio. Desarrollé habilidades de marketing básico, comunicación de valor y gestión de expectativas. También aprendí a comunicar el propósito del proyecto sin sonar comercial en exceso.",
+    reflexion:
+      "Esta experiencia me enseñó que el servicio genuino requiere sostenibilidad económica. No puedo ayudar a todos gratis todo el tiempo, porque eso agota mi capacidad de crear valor. Al cobrar una suscripción, no solo obtengo recursos para mejorar el proyecto, sino que filtro a las personas realmente comprometidas con su crecimiento. Aprendí que la ética del emprendimiento está en cumplir lo prometido y entregar siempre más valor del que cuesta la inversión.",
+    loNumero: "LO2",
+    loDemostracion:
+      "Emprendí el desafío de transformar Fundamental Academy de una idea a un servicio concreto con estructura de membresía. Desarrollé nuevas habilidades de marketing, estrategia de lanzamiento, comunicación comercial con ética, y gestión de expectativas de clientes potenciales.",
+    tags: ["servicio", "emprendimiento", "marketing", "comunidad"],
+    imagen: imgSegundoLanzamiento,
   },
 ];
 
