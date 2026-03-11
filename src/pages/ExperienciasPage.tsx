@@ -61,8 +61,8 @@ const ExperienciasPage = () => {
                   {experiencias.map((exp, i) => (
                     <motion.div
                       key={exp.id}
-                      initial={{ opacity: 0, y: 20 }}
-                      whileInView={{ opacity: 1, y: 0 }}
+                      initial={{ opacity: 0, y: 20, filter: "blur(6px)" }}
+                      whileInView={{ opacity: 1, y: 0, filter: "blur(0px)" }}
                       viewport={{ once: true, margin: "-40px" }}
                       transition={{ duration: 0.4, delay: i * 0.08 }}
                     >
@@ -75,7 +75,7 @@ const ExperienciasPage = () => {
                             <img
                               src={exp.imagen}
                               alt={exp.titulo}
-                              className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                              className="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105"
                             />
                           </div>
                         )}

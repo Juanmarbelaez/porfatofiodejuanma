@@ -12,24 +12,24 @@ const PerfilPage = () => {
       {/* Header */}
       <div className="mb-16 text-center">
         <motion.div
-          initial={{ opacity: 0, scale: 0.8 }}
-          animate={{ opacity: 1, scale: 1 }}
-          transition={{ duration: 0.5, ease: [0.25, 0.1, 0.25, 1] }}
-          className="mx-auto mb-5 h-28 w-28 overflow-hidden rounded-full border-2 border-primary"
+          initial={{ opacity: 0, scale: 0.8, filter: "blur(12px)" }}
+          animate={{ opacity: 1, scale: 1, filter: "blur(0px)" }}
+          transition={{ duration: 0.6, ease: [0.25, 0.1, 0.25, 1] }}
+          className="mx-auto mb-5 h-40 w-40 overflow-hidden rounded-full border-2 border-primary shadow-lg shadow-primary/10"
         >
-          <img src={profilePhoto} alt={perfil.nombre} className="h-full w-full object-cover" />
+          <img src={profilePhoto} alt={perfil.nombre} className="h-full w-full object-cover object-top" />
         </motion.div>
         <motion.h1
-          initial={{ opacity: 0, y: 12 }}
-          animate={{ opacity: 1, y: 0 }}
+          initial={{ opacity: 0, y: 12, filter: "blur(8px)" }}
+          animate={{ opacity: 1, y: 0, filter: "blur(0px)" }}
           transition={{ duration: 0.5, delay: 0.15 }}
           className="mb-2 font-serif text-5xl"
         >
           {perfil.nombre}
         </motion.h1>
         <motion.p
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
+          initial={{ opacity: 0, filter: "blur(6px)" }}
+          animate={{ opacity: 1, filter: "blur(0px)" }}
           transition={{ duration: 0.4, delay: 0.3 }}
           className="text-muted-foreground"
         >

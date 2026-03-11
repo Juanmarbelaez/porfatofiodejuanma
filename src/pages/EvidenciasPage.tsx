@@ -54,8 +54,8 @@ const EvidenciasPage = () => {
                 {experiencias.map((exp, i) => (
                   <motion.div
                     key={exp.id}
-                    initial={{ opacity: 0, scale: 0.95 }}
-                    whileInView={{ opacity: 1, scale: 1 }}
+                    initial={{ opacity: 0, scale: 0.95, filter: "blur(6px)" }}
+                    whileInView={{ opacity: 1, scale: 1, filter: "blur(0px)" }}
                     viewport={{ once: true, margin: "-40px" }}
                     transition={{ duration: 0.4, delay: i * 0.08 }}
                   >
