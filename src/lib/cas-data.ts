@@ -188,26 +188,6 @@ export const experienciasIniciales: Experiencia[] = [
     imagen: imgLazo,
   },
   {
-    id: "assault-bike",
-    fechaPeriodo: "Enero de 2025 – (continúa)",
-    titulo: "Assault Bike: cardio de alta intensidad",
-    tipo: "Actividad",
-    descripcion:
-      "Utilizo el assault bike (bicicleta de aire) como uno de mis ejercicios cardiovasculares al final de mis sesiones de gimnasio. Lo intercalo con el salto de lazo y la caminata inclinada para mantener variedad y trabajar diferentes sistemas energéticos.",
-    proposito:
-      "Quería incluir un cardio de alta intensidad que me permitiera mejorar mi capacidad cardiovascular en poco tiempo. El assault bike es uno de los ejercicios más exigentes y me ayuda a desarrollar resistencia mental además de física.",
-    evidencias: [imgAssaultBike],
-    desafiosHabilidades:
-      "El assault bike es extremadamente demandante: los primeros intentos fueron agotadores y me costaba completar intervalos cortos. Tuve que desarrollar tolerancia al esfuerzo máximo, control de la respiración y la mentalidad de empujar más allá de la incomodidad.",
-    reflexion:
-      "El assault bike me enseñó que el crecimiento real ocurre cuando estás incómodo. Cada sesión es una batalla mental tanto como física. Me ha hecho más resiliente y me ha demostrado que puedo soportar más de lo que creo, una lección que aplico fuera del gimnasio también.",
-    loNumero: "LO4",
-    loDemostracion:
-      "Mostré perseverancia al mantener el uso del assault bike como parte de mi rutina a pesar de ser el ejercicio que más me cuesta. No evité la incomodidad sino que la busqué como herramienta de crecimiento constante.",
-    tags: ["cardio", "intensidad", "resiliencia", "gimnasio"],
-    imagen: imgAssaultBike,
-  },
-  {
     id: "walkingpad",
     fechaPeriodo: "2025 – (continúa)",
     titulo: "WalkingPad: caminar mientras trabajo",
