@@ -34,7 +34,7 @@ const EvidenciasPage = () => {
       ) : (
         <div className="space-y-12">
           {grouped.map(({ lo, experiencias }) => (
-            <section key={lo}>
+            <section key={lo} id={lo} className="scroll-mt-24">
               <div className="mb-4 flex items-center gap-3">
                 <BookOpen className="h-5 w-5 text-primary" />
                 <div>
