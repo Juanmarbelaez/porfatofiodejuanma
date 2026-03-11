@@ -62,9 +62,10 @@ const HomePage = () => {
             (tipo) => {
               const Icon = tipoIcons[tipo];
               return (
-                <div
+                <Link
                   key={tipo}
-                  className={`flex items-center gap-2.5 rounded-full px-5 py-2.5 ${tipoBgClasses[tipo]}`}
+                  to={`/experiencias#${tipo}`}
+                  className={`flex items-center gap-2.5 rounded-full px-5 py-2.5 ${tipoBgClasses[tipo]} transition-all hover:scale-105`}
                 >
                   <Icon className={`h-4 w-4 ${tipoColorClasses[tipo]}`} />
                   <span className={`text-sm font-semibold ${tipoColorClasses[tipo]}`}>
