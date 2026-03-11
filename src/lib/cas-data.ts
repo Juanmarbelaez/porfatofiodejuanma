@@ -98,6 +98,11 @@ import imgPodcast from "@/assets/experiencias/podcast-dayana.jpeg";
 import imgMacroproyecto from "@/assets/experiencias/macroproyecto-colombia.png";
 import imgFundamental from "@/assets/experiencias/prelanzamiento-fundamental.jpeg";
 import imgNutricion from "@/assets/experiencias/certificacion-nutricion.jpeg";
+import imgCaminatas from "@/assets/experiencias/caminatas-domingos.jpeg";
+import imgWalkingpad from "@/assets/experiencias/walkingpad.jpeg";
+import imgKickboxing from "@/assets/experiencias/kickboxing.jpeg";
+import imgLazo from "@/assets/experiencias/saltar-lazo.jpeg";
+import imgAssaultBike from "@/assets/experiencias/assault-bike.jpeg";
 
 export const experienciasIniciales: Experiencia[] = [
   {
