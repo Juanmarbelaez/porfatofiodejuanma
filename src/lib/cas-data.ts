@@ -130,7 +130,7 @@ export const experienciasIniciales: Experiencia[] = [
   {
     id: "caminatas-domingos",
     fechaPeriodo: "Diciembre de 2023 – (continúa)",
-    titulo: "Caminatas dominicales con mi padre",
+    titulo: "Caminatas con mi padre",
     tipo: "Actividad",
     descripcion:
       "Todos los domingos salgo a caminar con mi padre como un hábito que mantenemos desde diciembre de 2023. Recorremos senderos y zonas verdes cercanas, combinando ejercicio con tiempo de calidad familiar y contacto con la naturaleza.",
