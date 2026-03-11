@@ -22,6 +22,16 @@ const tipoColorClasses: Record<TipoExperiencia, string> = {
 
 const ExperienciasPage = () => {
   const experiencias = experienciasIniciales;
+  const location = useLocation();
+
+  useEffect(() => {
+    if (location.hash) {
+      const el = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+      if (el) {
+        setTimeout(() => el.scrollIntoView({ behavior: "smooth" }), 300);
+      }
+    }
+  }, [location.hash]);
 
   const grouped = tipos
     .map((tipo) => ({
