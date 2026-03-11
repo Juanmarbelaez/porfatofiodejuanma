@@ -17,7 +17,7 @@ const PerfilPage = () => {
           transition={{ duration: 0.6, ease: [0.25, 0.1, 0.25, 1] }}
           className="mx-auto mb-5 h-40 w-40 overflow-hidden rounded-full border-2 border-primary shadow-lg shadow-primary/10"
         >
-          <img src={profilePhoto} alt={perfil.nombre} className="h-full w-full object-cover object-top" />
+          <img src={profilePhoto} alt={perfil.nombre} className="h-full w-full object-cover object-center" />
         </motion.div>
         <motion.h1
           initial={{ opacity: 0, y: 12, filter: "blur(8px)" }}

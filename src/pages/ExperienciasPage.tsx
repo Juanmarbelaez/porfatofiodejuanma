@@ -1,5 +1,6 @@
+import { useEffect } from "react";
 import { experienciasIniciales, TipoExperiencia } from "@/lib/cas-data";
-import { Link } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 import { motion } from "framer-motion";
 import { TypeBadge, LOBadge } from "@/components/CASBadges";
 import { Calendar, Sparkles, Dumbbell, Heart } from "lucide-react";
@@ -21,6 +22,16 @@ const tipoColorClasses: Record<TipoExperiencia, string> = {
 
 const ExperienciasPage = () => {
   const experiencias = experienciasIniciales;
+  const location = useLocation();
+
+  useEffect(() => {
+    if (location.hash) {
+      const el = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+      if (el) {
+        setTimeout(() => el.scrollIntoView({ behavior: "smooth" }), 300);
+      }
+    }
+  }, [location.hash]);
 
   const grouped = tipos
     .map((tipo) => ({

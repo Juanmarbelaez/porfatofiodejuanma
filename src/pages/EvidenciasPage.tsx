@@ -1,5 +1,6 @@
+import { useEffect } from "react";
 import { experienciasIniciales, LO_DESCRIPCIONES, LONumero } from "@/lib/cas-data";
-import { Link } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 import { motion } from "framer-motion";
 import { Archive, BookOpen } from "lucide-react";
 import { LOBadge } from "@/components/CASBadges";
@@ -9,6 +10,16 @@ const allLOs: LONumero[] = ["LO1", "LO2", "LO3", "LO4", "LO5", "LO6", "LO7"];
 
 const EvidenciasPage = () => {
   const conImagen = experienciasIniciales.filter((exp) => exp.imagen);
+  const location = useLocation();
+
+  useEffect(() => {
+    if (location.hash) {
+      const el = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+      if (el) {
+        setTimeout(() => el.scrollIntoView({ behavior: "smooth" }), 300);
+      }
+    }
+  }, [location.hash]);
 
   const grouped = allLOs
     .map((lo) => ({
