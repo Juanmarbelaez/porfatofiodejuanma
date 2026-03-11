@@ -144,7 +144,7 @@ export const experienciasIniciales: Experiencia[] = [
     id: "presidente-comite",
     fechaPeriodo: "23 de octubre de 2025",
     titulo: "Presidente del Comité Escolar de Convivencia",
-    tipo: "Actividad",
+    tipo: "Servicio",
     descripcion:
       "Lideré reuniones, apoyé mediación de conflictos y colaboré con convivencia/coordinación para mejorar el ambiente escolar.",
     proposito:
