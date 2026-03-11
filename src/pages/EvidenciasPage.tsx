@@ -29,11 +29,11 @@ const EvidenciasPage = () => {
               to={`/experiencias/${exp.id}`}
               className="group relative overflow-hidden rounded-xl border border-border/50 transition-all hover:border-primary/40 hover:shadow-lg hover:shadow-primary/5"
             >
-              <div className="aspect-square overflow-hidden">
+              <div className="aspect-[4/3] overflow-hidden">
                 <img
                   src={exp.imagen}
                   alt={exp.titulo}
-                  className="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105"
+                  className="h-full w-full object-cover object-center transition-transform duration-500 group-hover:scale-105"
                 />
               </div>
               <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-background/90 to-transparent p-4 pt-10">
