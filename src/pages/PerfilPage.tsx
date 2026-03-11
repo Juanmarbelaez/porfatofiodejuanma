@@ -9,8 +9,8 @@ const PerfilPage = () => {
     <div className="mx-auto max-w-3xl px-4 py-16">
       {/* Header */}
       <div className="mb-16 text-center">
-        <div className="mx-auto mb-5 flex h-20 w-20 items-center justify-center rounded-full border-2 border-primary bg-primary/10">
-          <User className="h-9 w-9 text-primary" />
+        <div className="mx-auto mb-5 h-28 w-28 overflow-hidden rounded-full border-2 border-primary">
+          <img src={profilePhoto} alt={perfil.nombre} className="h-full w-full object-cover" />
         </div>
         <h1 className="mb-2 font-serif text-5xl">{perfil.nombre}</h1>
         <p className="text-muted-foreground">
