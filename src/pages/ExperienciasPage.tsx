@@ -1,10 +1,31 @@
 import { experienciasIniciales, TipoExperiencia } from "@/lib/cas-data";
 import { Link } from "react-router-dom";
 import { TypeBadge, LOBadge } from "@/components/CASBadges";
-import { Calendar } from "lucide-react";
+import { Calendar, Sparkles, Dumbbell, Heart } from "lucide-react";
+
+const tipos: TipoExperiencia[] = ["Creatividad", "Actividad", "Servicio"];
+
+const tipoIcons: Record<TipoExperiencia, typeof Sparkles> = {
+  Creatividad: Sparkles,
+  Actividad: Dumbbell,
+  Servicio: Heart,
+};
+
+const tipoColorClasses: Record<TipoExperiencia, string> = {
+  Creatividad: "text-cas-creativity",
+  Actividad: "text-cas-activity",
+  Servicio: "text-cas-service",
+};
 
 const ExperienciasPage = () => {
   const experiencias = experienciasIniciales;
+
+  const grouped = tipos
+    .map((tipo) => ({
+      tipo,
+      experiencias: experiencias.filter((exp) => exp.tipo === tipo),
+    }))
+    .filter((g) => g.experiencias.length > 0);
 
   return (
     <div className="mx-auto max-w-4xl px-4 py-16">
@@ -20,37 +41,51 @@ const ExperienciasPage = () => {
           Próximamente se agregarán experiencias.
         </p>
       ) : (
-        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-          {experiencias.map((exp) => (
-            <Link
-              key={exp.id}
-              to={`/experiencias/${exp.id}`}
-              className="group block overflow-hidden rounded-xl border border-border/50 bg-card transition-all hover:border-primary/40 hover:shadow-lg hover:shadow-primary/5"
-            >
-              {exp.imagen && (
-                <div className="aspect-square overflow-hidden">
-                  <img
-                    src={exp.imagen}
-                    alt={exp.titulo}
-                    className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
-                  />
+        <div className="space-y-12">
+          {grouped.map(({ tipo, experiencias }) => {
+            const Icon = tipoIcons[tipo];
+            return (
+              <section key={tipo} id={tipo} className="scroll-mt-24">
+                <div className="mb-4 flex items-center gap-3">
+                  <Icon className={`h-5 w-5 ${tipoColorClasses[tipo]}`} />
+                  <h2 className="font-serif text-2xl text-foreground">{tipo}</h2>
+                  <span className="text-sm text-muted-foreground">({experiencias.length})</span>
                 </div>
-              )}
-              <div className="p-4">
-                <div className="mb-2 flex flex-wrap items-center gap-1.5">
-                  <TypeBadge tipo={exp.tipo} />
-                  <LOBadge lo={exp.loNumero} />
+                <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+                  {experiencias.map((exp) => (
+                    <Link
+                      key={exp.id}
+                      to={`/experiencias/${exp.id}`}
+                      className="group block overflow-hidden rounded-xl border border-border/50 bg-card transition-all hover:border-primary/40 hover:shadow-lg hover:shadow-primary/5"
+                    >
+                      {exp.imagen && (
+                        <div className="aspect-square overflow-hidden">
+                          <img
+                            src={exp.imagen}
+                            alt={exp.titulo}
+                            className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                          />
+                        </div>
+                      )}
+                      <div className="p-4">
+                        <div className="mb-2 flex flex-wrap items-center gap-1.5">
+                          <TypeBadge tipo={exp.tipo} />
+                          <LOBadge lo={exp.loNumero} />
+                        </div>
+                        <h2 className="mb-1 font-serif text-lg text-foreground group-hover:text-primary transition-colors">
+                          {exp.titulo}
+                        </h2>
+                        <span className="flex items-center gap-1 text-xs text-muted-foreground">
+                          <Calendar className="h-3 w-3" />
+                          {exp.fechaPeriodo}
+                        </span>
+                      </div>
+                    </Link>
+                  ))}
                 </div>
-                <h2 className="mb-1 font-serif text-lg text-foreground group-hover:text-primary transition-colors">
-                  {exp.titulo}
-                </h2>
-                <span className="flex items-center gap-1 text-xs text-muted-foreground">
-                  <Calendar className="h-3 w-3" />
-                  {exp.fechaPeriodo}
-                </span>
-              </div>
-            </Link>
-          ))}
+              </section>
+            );
+          })}
         </div>
       )}
     </div>
