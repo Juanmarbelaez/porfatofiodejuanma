@@ -273,7 +273,7 @@ export const experienciasIniciales: Experiencia[] = [
     titulo: "Podcast con la Dra. Dayana Herrera (Dra. Yogui)",
     tipo: "Creatividad",
     descripcion:
-      "Fui host/entrevistador; grabación en la terraza de la casa de Juan José; equipo apoyó grabación y Nicolás editó; guié la conversación y estructuré preguntas sobre entrenamiento, nutrición y estilo de vida.",
+      "Fui host/entrevistador; grabación en el patio de la casa de Juan José; equipo apoyó grabación y Nicolás editó; guié la conversación y estructuré preguntas sobre entrenamiento, nutrición y estilo de vida.",
     proposito:
       "Quería crear contenido con valor real, no solo entretenimiento. Me propuse entrevistar a alguien con conocimiento profesional en un tema que me apasiona para aprender, practicar mis habilidades de comunicación y compartir ese conocimiento con una audiencia.",
     evidencias: [imgPodcast],
