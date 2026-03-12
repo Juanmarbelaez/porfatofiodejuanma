@@ -213,7 +213,7 @@ export const experienciasIniciales: Experiencia[] = [
     titulo: "Certificación en Nutrición Moderna 2.0",
     tipo: "Creatividad",
     descripcion:
-      "Cursé la Certificación en Nutrición Moderna 2.0 del Dr. Guillermo Rodríguez Navarrete (Nutri Guillermo), un programa extenso que abarca alimentación, sueño, ritmos circadianos, suplementación y hábitos de salud basados en evidencia científica.",
+      "Cursé la Certificación en Nutrición Moderna 2.0 del Dr. Guillermo Rodríguez Navarrete (Nutrillermo), un programa extenso que abarca alimentación, sueño, ritmos circadianos, suplementación y hábitos de salud basados en evidencia científica.",
     proposito:
       "Quería profundizar mi conocimiento en nutrición más allá de lo superficial. Como alguien que entrena y busca optimizar su rendimiento y salud, sentí la necesidad de formarme con un profesional serio para tomar decisiones informadas sobre mi alimentación y poder compartir ese conocimiento con otros.",
     evidencias: [imgNutricion],
