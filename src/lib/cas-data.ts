@@ -105,6 +105,12 @@ import imgLazo from "@/assets/experiencias/saltar-lazo.jpeg";
 import imgAssaultBike from "@/assets/experiencias/assault-bike.jpeg";
 import imgSegundoLanzamiento from "@/assets/experiencias/segundo-lanzamiento-fundamental.jpeg";
 import imgLlamadasPreguntas from "@/assets/experiencias/llamadas-preguntas-respuestas.jpeg";
+import vidHandpan from "@/assets/experiencias/handpan-papa.mp4";
+import imgNetworking from "@/assets/experiencias/networking-emprendedores.jpeg";
+import vidPodcastGoro from "@/assets/experiencias/podcast-goro.mp4";
+import vidGimnasioMiguelPablo from "@/assets/experiencias/gimnasio-miguel-pablo.mp4";
+import imgPodcastMuscleNutrition from "@/assets/experiencias/podcast-muscle-nutrition.jpeg";
+import imgAngelesElite from "@/assets/experiencias/video-angeles-elite.jpeg";
 
 export const experienciasIniciales: Experiencia[] = [
   {
@@ -386,6 +392,126 @@ export const experienciasIniciales: Experiencia[] = [
       "Mostré perseverancia al mantener el uso del assault bike como parte de mi rutina a pesar de ser el ejercicio que más me cuesta. No evité la incomodidad sino que la busqué como herramienta de crecimiento constante.",
     tags: ["cardio", "intensidad", "resiliencia", "gimnasio"],
     imagen: imgAssaultBike,
+  },
+  {
+    id: "handpan-papa",
+    fechaPeriodo: "Enero de 2026",
+    titulo: "Clase de handpan con mi padre",
+    tipo: "Actividad",
+    descripcion:
+      "En enero de 2026 tomé una clase introductoria de handpan junto a mi padre. Fue la primera vez que los dos tocamos este instrumento de percusión. La tomamos con un profesor que nos guio en los fundamentos y nos enseñó a identificar el sonido de cada nota. La experiencia nos gustó tanto que compramos un handpan un mes después.",
+    proposito:
+      "Quería encontrar una actividad que me sacara del ciclo de gimnasio y trabajo, y que pudiera compartir con mi padre en un contexto completamente distinto a nuestras caminatas dominicales. La música siempre me llamó la atención pero nunca la había explorado en serio. El handpan me pareció un instrumento que exige calma, atención y sensibilidad, tres cosas que quería practicar más.",
+    evidencias: [vidHandpan],
+    desafiosHabilidades:
+      "Coordinar el movimiento de las manos en un instrumento que nunca había tocado fue el primer obstáculo real. La percusión requiere precisión, tempo y escucha activa; las primeras notas salían mal y mantener el ritmo costaba. Aprendí a ser paciente con el proceso de aprendizaje y a disfrutar los momentos de descubrimiento sin presionarme por dominar el instrumento rápido.",
+    reflexion:
+      "Tocar handpan con mi padre fue una experiencia distinta a todo lo que tenía en mi portafolio. Me di cuenta de que necesito actividades que no tengan un objetivo de rendimiento: solo estar presente, escuchar y disfrutar. Eso también es crecimiento. Me llevé la lección de que reconocer una debilidad, en este caso mi poca exploración del mundo artístico y musical, y decidir trabajarla, es un acto de madurez.",
+    loNumero: "LO1",
+    loDemostracion:
+      "Identifiqué que mi vida giraba casi completamente en torno al rendimiento físico y la productividad, y que el lado artístico era un área donde podía crecer. La clase de handpan fue una respuesta directa a esa brecha.",
+    tags: ["música", "familia", "bienestar", "crecimiento personal"],
+    imagen: vidHandpan,
+  },
+  {
+    id: "networking-emprendedores",
+    fechaPeriodo: "Fines de enero de 2026",
+    titulo: "Networking con emprendedores digitales",
+    tipo: "Creatividad",
+    descripcion:
+      "A finales de enero de 2026 asistí a un asado al que me invitó un miembro de mi equipo. El encuentro reunió a emprendedores digitales que hacen e-commerce, trading y creación de contenido, todos generando ingresos en línea. Fue un espacio informal donde cada uno compartió sus experiencias, estrategias y aprendizajes construyendo negocios en el entorno digital.",
+    proposito:
+      "Quería rodearme de personas que estuvieran construyendo algo en el mundo digital, no solo consumiéndolo. Llevo tiempo desarrollando Fundamental Academy y necesitaba conocer de primera mano cómo otros jóvenes están generando impacto y sostenibilidad económica desde sus computadores. Buscaba perspectivas distintas a las mías para ampliar mi forma de pensar sobre el emprendimiento.",
+    evidencias: [imgNetworking],
+    desafiosHabilidades:
+      "El principal reto fue desenvolverme en un espacio donde la mayoría tenía más experiencia y edad que yo. Tuve que aprender a aportar valor desde lo que sí sé, sin fingir más experiencia de la que tengo. Practiqué escucha activa, formulé preguntas útiles y logré establecer conexiones genuinas con personas del nicho.",
+    reflexion:
+      "Esta reunión me confirmó que el emprendimiento digital no es una moda; es una forma real de generar impacto en el mundo. Conocer personas con modelos de negocio distintos, e-commerce, trading, contenido, me hizo ver que todos enfrentamos preguntas similares sobre consistencia, monetización y propósito. Salí con la cabeza llena de ideas y con la convicción de que construir algo propio en el entorno digital tiene una relevancia que va mucho más allá de lo individual.",
+    loNumero: "LO6",
+    loDemostracion:
+      "El emprendimiento digital representa un cambio económico y social de alcance global: millones de personas están construyendo medios de vida y comunidades en línea, redefiniendo el trabajo y la creación de valor. Participar activamente en ese ecosistema y reflexionar sobre su impacto me mostró que mi proyecto no es solo personal, sino parte de un fenómeno que está cambiando la forma en que las personas aprenden, se organizan y generan bienestar.",
+    tags: ["emprendimiento", "digital", "networking", "economía global"],
+    imagen: imgNetworking,
+  },
+  {
+    id: "podcast-goro",
+    fechaPeriodo: "Marzo de 2026",
+    titulo: "Podcast Reprograma tu Cuerpo – episodio con Goro",
+    tipo: "Creatividad",
+    descripcion:
+      "En marzo de 2026 grabé el primer episodio oficial de mi podcast 'Reprograma tu Cuerpo' con Goro, un creador de contenido especializado en nutrición, entrenamiento, sueño y optimización hormonal enfocado en emprendedores. Fui host del episodio, preparé las preguntas y conduje la conversación en un estudio de grabación con iluminación y equipo de audio profesional.",
+    proposito:
+      "Quería lanzar el podcast con un invitado que tuviera credibilidad en el nicho de salud y que aportara una perspectiva distinta a la mía. Goro y yo trabajamos el mismo tema pero con enfoques y audiencias diferentes: él se dirige a emprendedores adultos y yo a jóvenes. Esa diferencia hacía la conversación más interesante y me obligaba a aprender a entrevistar a alguien con más experiencia que yo.",
+    evidencias: [vidPodcastGoro],
+    desafiosHabilidades:
+      "El mayor reto fue mantener el hilo de la conversación sin interrumpir el flujo natural del invitado, equilibrando las preguntas preparadas con la escucha activa. Tuve que adaptarme en tiempo real cuando la conversación tomaba giros inesperados y redirigirla sin que se notara. Mejoré mis habilidades de conducción de entrevistas, coordinación de producción y creación colaborativa de contenido.",
+    reflexion:
+      "Trabajar con Goro me enseñó que los mejores episodios de podcast no se improvisan ni se siguen al pie de la letra: están en el punto intermedio entre preparación y apertura. Entrevistar a alguien con más trayectoria que yo requiere humildad intelectual, no inseguridad. Hay que saber cuándo ceder el espacio y cuándo retomarlo. El episodio quedó con alto valor para la audiencia y me motivó a seguir produciendo con esa calidad.",
+    loNumero: "LO5",
+    loDemostracion:
+      "Colaboré con Goro reconociendo desde el principio que era una creación compartida: su conocimiento y mi estructura. Tuve que adaptar mi rol de host para que la conversación funcionara para los dos, identificar cuándo la dinámica favorecía al episodio y cuándo yo necesitaba retomar el control, y confiar en el equipo técnico para que la producción estuviera a la altura del contenido.",
+    tags: ["podcast", "colaboración", "salud", "contenido"],
+    imagen: vidPodcastGoro,
+  },
+  {
+    id: "gimnasio-miguel-pablo",
+    fechaPeriodo: "Marzo de 2026",
+    titulo: "Sesión de gimnasio con Miguel Ángel y Pablo",
+    tipo: "Actividad",
+    descripcion:
+      "En marzo de 2026 entrené en el gimnasio con Miguel Ángel López y Pablo Andrés Cabanillas. Pablo nos invitó y compartimos una sesión de alta intensidad donde nos exigimos mutuamente más de lo habitual. Fue una sesión de fuerza y cardio en la que la dinámica de grupo elevó el nivel de esfuerzo de los tres.",
+    proposito:
+      "Llevar años entrenando solo tiene sus límites. Quería experimentar lo que significa entrenar con personas de nivel similar, donde la presencia del otro actúa como motivación real. Pablo y Miguel tienen un compromiso serio con el entrenamiento, así que sabía que esa sesión iba a ser diferente a las habituales.",
+    evidencias: [vidGimnasioMiguelPablo],
+    desafiosHabilidades:
+      "Mantener el ritmo de una sesión diseñada para tres personas con distintas capacidades exigió adaptación constante. Tuve que esforzarme más de lo que haría en solitario para no bajar el nivel del grupo. Aprendí que la presión positiva de entrenar acompañado puede llevar el rendimiento a un punto que cuesta alcanzar solo.",
+    reflexion:
+      "Esa sesión me mostró algo que sé en teoría pero pocas veces experimento en la práctica: el entorno importa tanto como la disciplina individual. Entrenar con Miguel y Pablo no fue solo una sesión más; fue una demostración de que el compromiso con el entrenamiento también se sostiene en comunidad. Salí con más energía de la que entré, que es la señal de que algo estuvo bien.",
+    loNumero: "LO4",
+    loDemostracion:
+      "Mantuve mi compromiso con el entrenamiento de fuerza llevando tres años de práctica constante, y en esta sesión llevé ese compromiso a un nivel más exigente al entrenar con personas que me retaron a rendir por encima de mis límites habituales.",
+    tags: ["gimnasio", "equipo", "intensidad", "compromiso"],
+    imagen: vidGimnasioMiguelPablo,
+  },
+  {
+    id: "podcast-muscle-nutrition",
+    fechaPeriodo: "Marzo de 2026",
+    titulo: "Podcast Reprograma tu Cuerpo – episodio con Muscle Nutrition",
+    tipo: "Creatividad",
+    descripcion:
+      "En marzo de 2026 grabé el segundo episodio de 'Reprograma tu Cuerpo' con la pareja de nutricionistas conocida como Muscle Nutrition, creadores de contenido sobre nutrición deportiva y optimización muscular. Usamos el estudio de un cliente de un miembro de mi equipo, equipado con iluminación profesional, micrófonos y dos ángulos de cámara. Conduje la entrevista como host, explorando su enfoque sobre alimentación, composición corporal y hábitos de salud.",
+    proposito:
+      "Quería seguir construyendo el podcast con invitados que tuvieran expertise real y audiencia establecida. Muscle Nutrition trabaja con consultas de nutrición y con creación de contenido en redes al mismo tiempo, así que la conversación prometía ser técnica y práctica. También quería usar mi formación en nutrición para hacer preguntas más informadas y profundas de lo que haría sin esa base.",
+    evidencias: [imgPodcastMuscleNutrition],
+    desafiosHabilidades:
+      "Entrevistar a dos personas al mismo tiempo es técnicamente más complejo que una conversación uno a uno: hay que gestionar los turnos, evitar interrupciones y asegurarse de que ambos tengan espacio para desarrollar sus respuestas. Aprendí a manejar dinámicas de conversación en grupo, a usar mi conocimiento en nutrición para formular preguntas más específicas, y a coordinar una producción en un estudio que no era propio.",
+    reflexion:
+      "Este episodio me hizo notar el avance desde el podcast con Dayana Herrera. Mi seguridad al conducir la entrevista mejoró, las preguntas fueron más técnicas y la conversación fue más fluida. Ver ese progreso me confirmó que el podcast es un formato que me funciona y que vale la pena seguir desarrollando con consistencia y más ambición.",
+    loNumero: "LO2",
+    loDemostracion:
+      "Emprendí el reto de producir un podcast con dos invitados simultáneos en un formato de estudio profesional. Desarrollé nuevas habilidades de gestión conversacional, aplicación de conocimiento técnico en nutrición durante una entrevista en vivo, y coordinación de producción en un espacio compartido con un equipo externo.",
+    tags: ["podcast", "nutrición", "producción", "salud"],
+    imagen: imgPodcastMuscleNutrition,
+  },
+  {
+    id: "video-angeles-elite",
+    fechaPeriodo: "Abril de 2026",
+    titulo: "Video promocional para Ángeles Elite",
+    tipo: "Servicio",
+    descripcion:
+      "En abril de 2026 participé en la grabación de un video corto promocional para Ángeles Elite, el gimnasio donde entreno desde hace años. El video buscaba promover el nuevo plan estudiantil del gimnasio. Un equipo de producción filmó el contenido; yo aparecí como cliente real recomendando el espacio. Lo hice de manera voluntaria, sin compensación económica.",
+    proposito:
+      "Ángeles Elite es el mejor gimnasio en el que he entrenado y sentí que tenía sentido devolverles algo de lo que me han dado. El plan estudiantil me pareció una iniciativa que vale la pena apoyar porque facilita el acceso al entrenamiento a personas jóvenes que de otro modo no podrían costear una membresía. Quería que mi recomendación fuera genuina, no publicitaria.",
+    evidencias: [imgAngelesElite],
+    desafiosHabilidades:
+      "El reto fue comunicar de forma natural y auténtica frente a una cámara en un contexto que no controlaba del todo, sin guion rígido y con el equipo del gimnasio dirigiendo la producción. Tuve que adaptarme a sus indicaciones y mantener la autenticidad del mensaje sin sonar ensayado.",
+    reflexion:
+      "Hacer este video me hizo pensar en la diferencia entre promocionar algo por dinero y hacerlo porque lo crees de verdad. Elegir apoyar a Ángeles Elite gratis, cuando tengo experiencia en contenido y podría cobrar por ese tipo de apariciones, fue una decisión consciente. Aprendí que el servicio genuino se siente distinto al obligatorio, y que a veces la forma más honesta de agradecer es con tiempo y presencia.",
+    loNumero: "LO7",
+    loDemostracion:
+      "Consideré las implicaciones éticas de prestar mi imagen y tiempo a un negocio: me aseguré de recomendar algo en lo que realmente creo, de no exagerar los beneficios y de que mi participación fuera completamente voluntaria. Distinguí entre servicio auténtico y endoso vacío, y elegí actuar desde la integridad.",
+    tags: ["servicio", "comunidad", "gimnasio", "autenticidad"],
+    imagen: imgAngelesElite,
   },
 ];
 

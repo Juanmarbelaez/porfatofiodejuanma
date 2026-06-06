@@ -83,11 +83,21 @@ const ExperienciasPage = () => {
                       >
                         {exp.imagen && (
                           <div className="aspect-square overflow-hidden">
-                            <img
-                              src={exp.imagen}
-                              alt={exp.titulo}
-                              className="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105"
-                            />
+                            {exp.imagen.match(/\.mp4($|\?)/i) ? (
+                              <video
+                                src={exp.imagen}
+                                controls
+                                playsInline
+                                preload="metadata"
+                                className="h-full w-full object-cover object-top bg-black"
+                              />
+                            ) : (
+                              <img
+                                src={exp.imagen}
+                                alt={exp.titulo}
+                                className="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105"
+                              />
+                            )}
                           </div>
                         )}
                         <div className="p-4">
