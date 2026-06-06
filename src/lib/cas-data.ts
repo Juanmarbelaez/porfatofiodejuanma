@@ -105,6 +105,12 @@ import imgLazo from "@/assets/experiencias/saltar-lazo.jpeg";
 import imgAssaultBike from "@/assets/experiencias/assault-bike.jpeg";
 import imgSegundoLanzamiento from "@/assets/experiencias/segundo-lanzamiento-fundamental.jpeg";
 import imgLlamadasPreguntas from "@/assets/experiencias/llamadas-preguntas-respuestas.jpeg";
+import vidHandpan from "@/assets/experiencias/handpan-papa.mp4";
+import imgNetworking from "@/assets/experiencias/networking-emprendedores.jpeg";
+import vidPodcastGoro from "@/assets/experiencias/podcast-goro.mp4";
+import vidGimnasioMiguelPablo from "@/assets/experiencias/gimnasio-miguel-pablo.mp4";
+import imgPodcastMuscleNutrition from "@/assets/experiencias/podcast-muscle-nutrition.jpeg";
+import imgAngelesElite from "@/assets/experiencias/video-angeles-elite.jpeg";
 
 export const experienciasIniciales: Experiencia[] = [
   {
