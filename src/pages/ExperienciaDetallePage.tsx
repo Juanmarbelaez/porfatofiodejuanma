@@ -50,7 +50,17 @@ const ExperienciaDetallePage = () => {
           transition={{ duration: 0.6 }}
           className="mb-8 overflow-hidden rounded-xl"
         >
-          <img src={experiencia.imagen} alt={experiencia.titulo} className="w-full h-auto rounded-xl" />
+          {experiencia.imagen.match(/\.mp4($|\?)/i) ? (
+            <video
+              src={experiencia.imagen}
+              controls
+              playsInline
+              preload="metadata"
+              className="w-full h-auto rounded-xl bg-black"
+            />
+          ) : (
+            <img src={experiencia.imagen} alt={experiencia.titulo} className="w-full h-auto rounded-xl" />
+          )}
         </motion.div>
       )}
 
