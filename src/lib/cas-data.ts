@@ -95,7 +95,8 @@ import imgRepresentante from "@/assets/experiencias/representante-curso.jpeg";
 import imgPresidente from "@/assets/experiencias/presidente-comite.jpeg";
 import imgGimnasio from "@/assets/experiencias/entrenamiento-gimnasio.jpeg";
 import imgPodcast from "@/assets/experiencias/podcast-dayana.jpeg";
-import imgMacroproyecto from "@/assets/experiencias/macroproyecto-colombia.png";
+import macroproyectoCensurado from "@/assets/experiencias/macroproyecto-colombia-censurado.png.asset.json";
+const imgMacroproyecto = macroproyectoCensurado.url;
 import imgFundamental from "@/assets/experiencias/prelanzamiento-fundamental.jpeg";
 import imgNutricion from "@/assets/experiencias/certificacion-nutricion.jpeg";
 import imgCaminatas from "@/assets/experiencias/caminatas-domingos.jpeg";
@@ -256,7 +257,7 @@ export const experienciasIniciales: Experiencia[] = [
   {
     id: "presidente-comite",
     fechaPeriodo: "Octubre de 2025",
-    titulo: "Presidente del Comité Escolar de Convivencia",
+    titulo: "Participante del Comité Escolar de Convivencia",
     tipo: "Servicio",
     descripcion:
       "Asistí a reuniones, apoyé mediación de conflictos y colaboré con convivencia/coordinación para mejorar el ambiente escolar.",
@@ -264,7 +265,7 @@ export const experienciasIniciales: Experiencia[] = [
       "Quería involucrarme en algo que tuviera un impacto real en la convivencia del colegio. Sentía que podía aportar desde mi capacidad de escuchar y mediar, y quería entender mejor cómo funcionan los procesos de resolución de conflictos a nivel institucional.",
     evidencias: [imgPresidente],
     desafiosHabilidades:
-      "Tuve que aprender a ser imparcial en situaciones donde conocía a las personas involucradas. Desarrollé habilidades de mediación formal, toma de decisiones bajo presión y manejo de información confidencial. También mejoré mi capacidad de dirigir reuniones de forma ordenada.",
+      "Tuve que aprender a ser imparcial en situaciones donde conocía a las personas involucradas. Desarrollé habilidades de mediación formal, toma de decisiones bajo presión y manejo de información confidencial. También mejoré mi capacidad de participar en reuniones de forma ordenada.",
     reflexion:
       "Esta experiencia me enseñó la importancia de la ética en el liderazgo. No siempre es fácil tomar la decisión correcta cuando hay presión social, pero aprendí que la justicia y la transparencia siempre deben ir primero. Me hizo más consciente de cómo mis acciones afectan a otros.",
     loNumero: "LO7",
