@@ -95,7 +95,7 @@ import imgRepresentante from "@/assets/experiencias/representante-curso.jpeg";
 import imgPresidente from "@/assets/experiencias/presidente-comite.jpeg";
 import imgGimnasio from "@/assets/experiencias/entrenamiento-gimnasio.jpeg";
 import imgPodcast from "@/assets/experiencias/podcast-dayana.jpeg";
-import macroproyectoCensurado from "@/assets/experiencias/macroproyecto-colombia-censurado.png.asset.json";
+import macroproyectoCensurado from "@/assets/experiencias/macroproyecto-segunda-persona.png.asset.json";
 const imgMacroproyecto = macroproyectoCensurado.url;
 import imgFundamental from "@/assets/experiencias/prelanzamiento-fundamental.jpeg";
 import imgNutricion from "@/assets/experiencias/certificacion-nutricion.jpeg";
